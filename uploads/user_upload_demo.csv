@@ -1,0 +1,7 @@
+Product_ID,Product_Name,Category,Monthly_Sales,Time,Price ($),Stock_Level,Promotion
+16,Wireless Earbuds,Electronics,73,2025-10,48,15,No
+24,HDMI Cable,Electronics,213,2025-10,14,386,Yes
+31,Organic Pasta,Groceries,331,2025-10,4,807,Yes
+55,Desk Organizer,Office Supplies,69,2025-10,17,1200,No
+76,Cotton T-Shirt,Clothing & Accessories,216,2025-10,14,416,No
+91,Face Moisturizer,Health & Beauty,135,2025-10,21,177,No

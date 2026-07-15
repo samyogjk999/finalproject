@@ -1,0 +1,6 @@
+Product_ID,Product_Name,Category,Monthly_Sales,Time,Price ($),Stock_Level,Promotion
+16,Wireless Earbuds,Electronics,82,2025-11,47,160,Yes
+17,USB Hub,Electronics,95,2025-11,28,185,No
+18,Portable Charger,Electronics,105,2025-11,37,210,No
+19,Bluetooth Speaker,Electronics,73,2025-11,56,145,Yes
+20,Smart Watch,Electronics,44,2025-11,142,88,No

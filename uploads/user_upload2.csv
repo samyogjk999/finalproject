@@ -1,0 +1,6 @@
+Product_ID,Product_Name,Category,Monthly_Sales,Time,Price ($),Stock_Level,Promotion
+16,Wireless Earbuds,Electronics,82,2025-11,47,160,Yes
+31,Yoga Mat,Fitness Equipment,48,2025-11,24,95,No
+46,Sticky Notes,Office Supplies,120,2025-11,4,240,No
+61,Cotton T-Shirt,Clothing & Accessories,155,2025-11,14,310,Yes
+76,Face Moisturizer,Health & Beauty,110,2025-11,18,220,No

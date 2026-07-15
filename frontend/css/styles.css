@@ -1,0 +1,261 @@
+/* 💜 Clean & Elegant Inventory Forecasting App - Theme: Dark Purple Accent */
+
+/* === THEME VARIABLES === */
+:root {
+  --color-primary: #5b21b6; /* Dark Purple */
+  --color-primary-light: #8b5cf6; /* Lighter Purple */
+  --color-primary-dark: #3c1672;
+  --color-primary-gradient: linear-gradient(135deg, #3c1672, #8b5cf6);
+
+  --color-success: #ffffff;
+  --color-success-gradient: linear-gradient(135deg, #ffffff, #f4f4f5);
+
+  --color-danger: #7f1d1d;
+  --color-danger-gradient: linear-gradient(135deg, #7f1d1d, #ef4444);
+
+  --color-bg-light: #f9fafb; /* Clean Light Background */
+  --color-bg-muted: #f3f4f6; /* Muted Grey Background */
+  --color-text-muted: #1f2937; /* Dark Grey Text */
+
+  --border-radius: 0.6rem;
+  --border-radius-lg: 1.25rem;
+  --box-shadow-light: 0 4px 24px rgba(91, 33, 182, 0.08);
+  --box-shadow-hover: 0 12px 32px rgba(91, 33, 182, 0.18);
+  --transition-fast: 0.25s ease;
+  --transition-slow: 0.5s ease;
+}
+
+/* === BASE === */
+body {
+  background: var(--color-bg-light);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* === TYPOGRAPHY === */
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-primary-dark);
+}
+
+h1 {
+  font-size: 3rem;
+  background: var(--color-primary-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  animation: fadeIn 1s ease;
+}
+
+h2 {
+  font-size: 2.25rem;
+  position: relative;
+  padding-bottom: 0.75rem;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: var(--color-primary-gradient);
+  border-radius: 2px;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: var(--color-primary-gradient);
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar li a:hover {
+  font-weight: 800;
+  color: var(--color-primary-light);
+}
+
+.navbar li a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 2px;
+  background: var(--color-primary-light);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.navbar li a:hover::after {
+  transform: scaleX(1);
+}
+
+.navbar-logo {
+  height: 40px;
+  transition: transform 0.3s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+/* === BUSINESS IMAGE CARD === */
+.business-image-card {
+  max-width: 850px;
+  margin: 2rem auto;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e5e7eb;
+  box-shadow: var(--box-shadow-light);
+  transition: transform var(--transition-slow), box-shadow var(--transition-slow);
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.business-image-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: var(--box-shadow-hover);
+  font-weight: bold;
+}
+
+.business-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.business-image-card:hover .business-image {
+  transform: scale(1.03);
+}
+
+/* === MAIN CONTENT === */
+.main-content {
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 1200px;
+  background: white;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--box-shadow-light);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* === CARDS === */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #f9fafb;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid #e5e7eb;
+  box-shadow: var(--box-shadow-light);
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: var(--box-shadow-hover);
+  font-weight: bold;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary-dark);
+}
+
+/* === BUTTONS === */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: white;
+  background: var(--color-primary-gradient);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(91, 33, 182, 0.25);
+  font-weight: 900;
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  h1 { font-size: 2.25rem; }
+  .main-content { margin: 1rem; padding: 1.5rem; }
+  .business-image-card { margin: 1rem; }
+}
+
+/* Inventory stock-status badges — shared across results.php, inventory_status.php, dashboard.php */
+.status-critical { background:#fde2e2; color:#b42318; }
+.status-warning  { background:#fff2cc; color:#946200; }
+.status-good      { background:#d8f3dc; color:#1b5e20; }
+.status-info      { background:#e0e7ff; color:#3730a3; }
+.status-neutral   { background:#eee;    color:#555;    }
+
+/* Banner headings (Dashboard welcome, History, Profile, Inventory Status) sit on
+   dark green boxes — override the site-wide dark-purple h1/h2 styling so text
+   stays readable instead of dark-purple-on-dark-green. */
+.banner-title {
+  color: #ffffff !important;
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  background-clip: unset !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+.brand-text { color: #ffffff !important; font-weight: 800; letter-spacing: 0.02em; }
+.banner-subtitle { color: rgba(255,255,255,0.9) !important; }

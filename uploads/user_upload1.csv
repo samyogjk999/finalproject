@@ -1,0 +1,6 @@
+Product_ID,Product_Name,Category,Monthly_Sales,Time,Price ($),Stock_Level,Promotion
+1,Organic Pasta,Groceries,210,2025-11,4,420,No
+2,Olive Oil,Groceries,185,2025-11,11,370,No
+3,Granola,Groceries,98,2025-11,5,195,Yes
+4,Quinoa,Groceries,145,2025-11,6,290,No
+5,Honey,Groceries,90,2025-11,8,180,Yes

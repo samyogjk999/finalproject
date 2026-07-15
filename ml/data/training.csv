@@ -1,0 +1,2311 @@
+Product_ID,Product_Name,Category,Monthly_Sales,Time,Price ($),Stock_Level,Promotion
+1,Blender,Home Appliances,70,2024-01,86,149,No
+1,Blender,Home Appliances,60,2024-02,69,139,Yes
+1,Blender,Home Appliances,76,2024-03,77,172,Yes
+1,Blender,Home Appliances,59,2024-04,69,108,Yes
+1,Blender,Home Appliances,52,2024-05,88,102,No
+1,Blender,Home Appliances,47,2024-06,81,76,No
+1,Blender,Home Appliances,53,2024-07,88,73,No
+1,Blender,Home Appliances,68,2024-08,75,91,Yes
+1,Blender,Home Appliances,66,2024-09,80,162,No
+1,Blender,Home Appliances,87,2024-10,71,149,Yes
+1,Blender,Home Appliances,94,2024-11,73,137,Yes
+1,Blender,Home Appliances,76,2024-12,92,139,No
+1,Blender,Home Appliances,91,2025-01,78,220,Yes
+1,Blender,Home Appliances,69,2025-02,86,95,Yes
+1,Blender,Home Appliances,50,2025-03,79,82,No
+1,Blender,Home Appliances,63,2025-04,84,101,No
+1,Blender,Home Appliances,60,2025-05,84,78,No
+1,Blender,Home Appliances,45,2025-06,95,112,No
+1,Blender,Home Appliances,45,2025-07,95,50,No
+1,Blender,Home Appliances,81,2025-08,85,97,Yes
+1,Blender,Home Appliances,52,2025-09,86,120,No
+1,Blender,Home Appliances,60,2025-10,92,71,No
+2,Microwave,Home Appliances,49,2024-01,142,104,No
+2,Microwave,Home Appliances,54,2024-02,144,113,Yes
+2,Microwave,Home Appliances,44,2024-03,158,96,No
+2,Microwave,Home Appliances,48,2024-04,131,60,Yes
+2,Microwave,Home Appliances,56,2024-05,132,133,Yes
+2,Microwave,Home Appliances,48,2024-06,134,58,Yes
+2,Microwave,Home Appliances,37,2024-07,141,89,No
+2,Microwave,Home Appliances,46,2024-08,160,107,No
+2,Microwave,Home Appliances,44,2024-09,160,103,No
+2,Microwave,Home Appliances,58,2024-10,150,137,No
+2,Microwave,Home Appliances,51,2024-11,142,72,No
+2,Microwave,Home Appliances,78,2024-12,146,180,No
+2,Microwave,Home Appliances,56,2025-01,131,94,No
+2,Microwave,Home Appliances,44,2025-02,139,69,No
+2,Microwave,Home Appliances,43,2025-03,165,79,No
+2,Microwave,Home Appliances,46,2025-04,156,113,No
+2,Microwave,Home Appliances,47,2025-05,166,84,No
+2,Microwave,Home Appliances,43,2025-06,142,50,No
+2,Microwave,Home Appliances,44,2025-07,153,52,No
+2,Microwave,Home Appliances,50,2025-08,139,89,Yes
+2,Microwave,Home Appliances,47,2025-09,166,96,No
+2,Microwave,Home Appliances,50,2025-10,158,106,No
+3,Air Fryer,Home Appliances,62,2024-01,92,76,Yes
+3,Air Fryer,Home Appliances,42,2024-02,107,57,No
+3,Air Fryer,Home Appliances,39,2024-03,92,71,Yes
+3,Air Fryer,Home Appliances,56,2024-04,86,92,Yes
+3,Air Fryer,Home Appliances,40,2024-05,109,63,No
+3,Air Fryer,Home Appliances,45,2024-06,102,91,Yes
+3,Air Fryer,Home Appliances,48,2024-07,89,59,Yes
+3,Air Fryer,Home Appliances,54,2024-08,98,86,Yes
+3,Air Fryer,Home Appliances,53,2024-09,104,124,No
+3,Air Fryer,Home Appliances,52,2024-10,106,63,No
+3,Air Fryer,Home Appliances,65,2024-11,91,127,No
+3,Air Fryer,Home Appliances,57,2024-12,87,116,No
+3,Air Fryer,Home Appliances,65,2025-01,81,131,Yes
+3,Air Fryer,Home Appliances,52,2025-02,92,74,No
+3,Air Fryer,Home Appliances,60,2025-03,95,121,Yes
+3,Air Fryer,Home Appliances,54,2025-04,78,78,Yes
+3,Air Fryer,Home Appliances,47,2025-05,110,110,No
+3,Air Fryer,Home Appliances,49,2025-06,102,88,No
+3,Air Fryer,Home Appliances,42,2025-07,101,58,No
+3,Air Fryer,Home Appliances,41,2025-08,104,46,No
+3,Air Fryer,Home Appliances,44,2025-09,102,106,No
+3,Air Fryer,Home Appliances,60,2025-10,110,97,No
+4,Toaster,Home Appliances,41,2024-01,43,70,No
+4,Toaster,Home Appliances,42,2024-02,51,69,Yes
+4,Toaster,Home Appliances,41,2024-03,39,99,Yes
+4,Toaster,Home Appliances,43,2024-04,41,107,Yes
+4,Toaster,Home Appliances,43,2024-05,46,89,Yes
+4,Toaster,Home Appliances,28,2024-06,51,42,No
+4,Toaster,Home Appliances,32,2024-07,53,74,No
+4,Toaster,Home Appliances,46,2024-08,43,92,Yes
+4,Toaster,Home Appliances,37,2024-09,51,87,No
+4,Toaster,Home Appliances,34,2024-10,47,42,No
+4,Toaster,Home Appliances,34,2024-11,50,60,No
+4,Toaster,Home Appliances,44,2024-12,50,85,No
+4,Toaster,Home Appliances,32,2025-01,43,72,No
+4,Toaster,Home Appliances,30,2025-02,47,55,No
+4,Toaster,Home Appliances,28,2025-03,52,55,No
+4,Toaster,Home Appliances,39,2025-04,39,78,Yes
+4,Toaster,Home Appliances,41,2025-05,52,75,No
+4,Toaster,Home Appliances,35,2025-06,47,52,No
+4,Toaster,Home Appliances,26,2025-07,48,30,No
+4,Toaster,Home Appliances,43,2025-08,48,58,Yes
+4,Toaster,Home Appliances,33,2025-09,45,62,No
+4,Toaster,Home Appliances,40,2025-10,52,60,No
+5,Coffee Maker,Home Appliances,72,2024-01,122,121,Yes
+5,Coffee Maker,Home Appliances,45,2024-02,114,57,Yes
+5,Coffee Maker,Home Appliances,51,2024-03,107,90,Yes
+5,Coffee Maker,Home Appliances,43,2024-04,117,76,No
+5,Coffee Maker,Home Appliances,45,2024-05,119,75,No
+5,Coffee Maker,Home Appliances,44,2024-06,133,51,No
+5,Coffee Maker,Home Appliances,55,2024-07,118,111,Yes
+5,Coffee Maker,Home Appliances,35,2024-08,119,70,No
+5,Coffee Maker,Home Appliances,48,2024-09,114,116,No
+5,Coffee Maker,Home Appliances,47,2024-10,131,94,No
+5,Coffee Maker,Home Appliances,58,2024-11,128,140,No
+5,Coffee Maker,Home Appliances,78,2024-12,125,185,No
+5,Coffee Maker,Home Appliances,52,2025-01,96,64,Yes
+5,Coffee Maker,Home Appliances,41,2025-02,135,63,No
+5,Coffee Maker,Home Appliances,36,2025-03,140,81,No
+5,Coffee Maker,Home Appliances,40,2025-04,122,83,No
+5,Coffee Maker,Home Appliances,55,2025-05,133,117,No
+5,Coffee Maker,Home Appliances,40,2025-06,138,54,No
+5,Coffee Maker,Home Appliances,54,2025-07,131,88,Yes
+5,Coffee Maker,Home Appliances,42,2025-08,138,101,No
+5,Coffee Maker,Home Appliances,48,2025-09,140,103,No
+5,Coffee Maker,Home Appliances,45,2025-10,137,106,No
+6,Rice Cooker,Home Appliances,45,2024-01,79,70,No
+6,Rice Cooker,Home Appliances,35,2024-02,86,39,No
+6,Rice Cooker,Home Appliances,28,2024-03,87,43,No
+6,Rice Cooker,Home Appliances,51,2024-04,78,88,Yes
+6,Rice Cooker,Home Appliances,35,2024-05,75,71,No
+6,Rice Cooker,Home Appliances,37,2024-06,84,82,No
+6,Rice Cooker,Home Appliances,38,2024-07,65,65,Yes
+6,Rice Cooker,Home Appliances,32,2024-08,86,40,No
+6,Rice Cooker,Home Appliances,42,2024-09,72,83,No
+6,Rice Cooker,Home Appliances,40,2024-10,65,90,Yes
+6,Rice Cooker,Home Appliances,39,2024-11,83,48,No
+6,Rice Cooker,Home Appliances,51,2024-12,88,83,No
+6,Rice Cooker,Home Appliances,49,2025-01,85,122,No
+6,Rice Cooker,Home Appliances,37,2025-02,84,45,No
+6,Rice Cooker,Home Appliances,54,2025-03,70,68,Yes
+6,Rice Cooker,Home Appliances,40,2025-04,61,51,Yes
+6,Rice Cooker,Home Appliances,48,2025-05,75,117,Yes
+6,Rice Cooker,Home Appliances,33,2025-06,77,76,No
+6,Rice Cooker,Home Appliances,39,2025-07,74,44,No
+6,Rice Cooker,Home Appliances,30,2025-08,88,70,No
+6,Rice Cooker,Home Appliances,47,2025-09,80,57,No
+6,Rice Cooker,Home Appliances,57,2025-10,78,118,Yes
+7,Electric Kettle,Home Appliances,47,2024-01,45,90,No
+7,Electric Kettle,Home Appliances,34,2024-02,49,51,No
+7,Electric Kettle,Home Appliances,54,2024-03,43,80,Yes
+7,Electric Kettle,Home Appliances,39,2024-04,42,62,No
+7,Electric Kettle,Home Appliances,64,2024-05,38,133,Yes
+7,Electric Kettle,Home Appliances,35,2024-06,45,78,No
+7,Electric Kettle,Home Appliances,32,2024-07,47,76,No
+7,Electric Kettle,Home Appliances,54,2024-08,46,91,Yes
+7,Electric Kettle,Home Appliances,48,2024-09,50,56,No
+7,Electric Kettle,Home Appliances,43,2024-10,40,96,No
+7,Electric Kettle,Home Appliances,45,2024-11,50,87,No
+7,Electric Kettle,Home Appliances,71,2024-12,44,162,No
+7,Electric Kettle,Home Appliances,47,2025-01,49,79,No
+7,Electric Kettle,Home Appliances,59,2025-02,37,147,Yes
+7,Electric Kettle,Home Appliances,40,2025-03,50,87,No
+7,Electric Kettle,Home Appliances,47,2025-04,50,68,No
+7,Electric Kettle,Home Appliances,58,2025-05,39,82,Yes
+7,Electric Kettle,Home Appliances,45,2025-06,40,92,Yes
+7,Electric Kettle,Home Appliances,42,2025-07,45,77,No
+7,Electric Kettle,Home Appliances,41,2025-08,49,77,No
+7,Electric Kettle,Home Appliances,44,2025-09,49,57,No
+7,Electric Kettle,Home Appliances,52,2025-10,40,102,No
+8,Hand Mixer,Home Appliances,31,2024-01,30,49,Yes
+8,Hand Mixer,Home Appliances,25,2024-02,40,43,No
+8,Hand Mixer,Home Appliances,36,2024-03,33,60,Yes
+8,Hand Mixer,Home Appliances,28,2024-04,40,68,No
+8,Hand Mixer,Home Appliances,31,2024-05,36,55,No
+8,Hand Mixer,Home Appliances,29,2024-06,37,45,Yes
+8,Hand Mixer,Home Appliances,26,2024-07,30,33,Yes
+8,Hand Mixer,Home Appliances,21,2024-08,36,42,No
+8,Hand Mixer,Home Appliances,26,2024-09,36,61,No
+8,Hand Mixer,Home Appliances,30,2024-10,39,40,No
+8,Hand Mixer,Home Appliances,27,2024-11,36,36,No
+8,Hand Mixer,Home Appliances,40,2024-12,30,70,Yes
+8,Hand Mixer,Home Appliances,29,2025-01,36,52,No
+8,Hand Mixer,Home Appliances,23,2025-02,41,51,No
+8,Hand Mixer,Home Appliances,38,2025-03,33,45,Yes
+8,Hand Mixer,Home Appliances,29,2025-04,38,40,Yes
+8,Hand Mixer,Home Appliances,28,2025-05,38,55,No
+8,Hand Mixer,Home Appliances,25,2025-06,38,54,No
+8,Hand Mixer,Home Appliances,22,2025-07,35,46,No
+8,Hand Mixer,Home Appliances,26,2025-08,43,48,No
+8,Hand Mixer,Home Appliances,28,2025-09,35,52,No
+8,Hand Mixer,Home Appliances,30,2025-10,32,47,Yes
+9,Food Processor,Home Appliances,46,2024-01,95,89,Yes
+9,Food Processor,Home Appliances,34,2024-02,124,61,No
+9,Food Processor,Home Appliances,28,2024-03,107,54,No
+9,Food Processor,Home Appliances,29,2024-04,126,37,No
+9,Food Processor,Home Appliances,30,2024-05,113,60,No
+9,Food Processor,Home Appliances,27,2024-06,121,67,No
+9,Food Processor,Home Appliances,24,2024-07,122,30,No
+9,Food Processor,Home Appliances,30,2024-08,94,45,Yes
+9,Food Processor,Home Appliances,36,2024-09,110,44,No
+9,Food Processor,Home Appliances,32,2024-10,120,79,No
+9,Food Processor,Home Appliances,37,2024-11,108,91,No
+9,Food Processor,Home Appliances,50,2024-12,129,73,No
+9,Food Processor,Home Appliances,43,2025-01,116,82,Yes
+9,Food Processor,Home Appliances,36,2025-02,113,49,No
+9,Food Processor,Home Appliances,29,2025-03,114,53,No
+9,Food Processor,Home Appliances,35,2025-04,97,67,Yes
+9,Food Processor,Home Appliances,33,2025-05,109,61,No
+9,Food Processor,Home Appliances,28,2025-06,106,36,No
+9,Food Processor,Home Appliances,33,2025-07,107,51,No
+9,Food Processor,Home Appliances,27,2025-08,128,55,No
+9,Food Processor,Home Appliances,35,2025-09,126,62,No
+9,Food Processor,Home Appliances,50,2025-10,108,123,Yes
+10,Sandwich Maker,Home Appliances,38,2024-01,32,92,No
+10,Sandwich Maker,Home Appliances,27,2024-02,32,58,No
+10,Sandwich Maker,Home Appliances,33,2024-03,36,43,No
+10,Sandwich Maker,Home Appliances,28,2024-04,37,37,No
+10,Sandwich Maker,Home Appliances,36,2024-05,32,73,No
+10,Sandwich Maker,Home Appliances,36,2024-06,32,81,Yes
+10,Sandwich Maker,Home Appliances,27,2024-07,34,47,No
+10,Sandwich Maker,Home Appliances,33,2024-08,33,78,Yes
+10,Sandwich Maker,Home Appliances,34,2024-09,34,81,No
+10,Sandwich Maker,Home Appliances,48,2024-10,30,75,Yes
+10,Sandwich Maker,Home Appliances,45,2024-11,32,89,No
+10,Sandwich Maker,Home Appliances,54,2024-12,35,119,No
+10,Sandwich Maker,Home Appliances,35,2025-01,32,51,No
+10,Sandwich Maker,Home Appliances,28,2025-02,37,53,No
+10,Sandwich Maker,Home Appliances,35,2025-03,37,55,No
+10,Sandwich Maker,Home Appliances,28,2025-04,38,64,No
+10,Sandwich Maker,Home Appliances,33,2025-05,32,73,No
+10,Sandwich Maker,Home Appliances,28,2025-06,32,59,No
+10,Sandwich Maker,Home Appliances,31,2025-07,37,64,No
+10,Sandwich Maker,Home Appliances,29,2025-08,35,46,No
+10,Sandwich Maker,Home Appliances,41,2025-09,34,72,Yes
+10,Sandwich Maker,Home Appliances,32,2025-10,39,61,No
+11,Slow Cooker,Home Appliances,28,2024-01,69,32,No
+11,Slow Cooker,Home Appliances,28,2024-02,75,53,No
+11,Slow Cooker,Home Appliances,26,2024-03,72,54,No
+11,Slow Cooker,Home Appliances,24,2024-04,63,47,No
+11,Slow Cooker,Home Appliances,36,2024-05,69,62,Yes
+11,Slow Cooker,Home Appliances,27,2024-06,63,61,No
+11,Slow Cooker,Home Appliances,25,2024-07,63,58,No
+11,Slow Cooker,Home Appliances,24,2024-08,69,40,No
+11,Slow Cooker,Home Appliances,24,2024-09,61,38,Yes
+11,Slow Cooker,Home Appliances,27,2024-10,67,64,No
+11,Slow Cooker,Home Appliances,38,2024-11,61,54,Yes
+11,Slow Cooker,Home Appliances,46,2024-12,53,78,Yes
+11,Slow Cooker,Home Appliances,27,2025-01,76,52,No
+11,Slow Cooker,Home Appliances,22,2025-02,71,45,No
+11,Slow Cooker,Home Appliances,27,2025-03,64,33,Yes
+11,Slow Cooker,Home Appliances,30,2025-04,62,64,Yes
+11,Slow Cooker,Home Appliances,30,2025-05,64,42,No
+11,Slow Cooker,Home Appliances,29,2025-06,54,35,Yes
+11,Slow Cooker,Home Appliances,22,2025-07,74,40,No
+11,Slow Cooker,Home Appliances,23,2025-08,68,43,No
+11,Slow Cooker,Home Appliances,24,2025-09,63,55,No
+11,Slow Cooker,Home Appliances,27,2025-10,76,40,No
+12,Induction Cooktop,Home Appliances,21,2024-01,113,24,No
+12,Induction Cooktop,Home Appliances,21,2024-02,100,42,No
+12,Induction Cooktop,Home Appliances,22,2024-03,86,25,Yes
+12,Induction Cooktop,Home Appliances,21,2024-04,99,28,No
+12,Induction Cooktop,Home Appliances,18,2024-05,113,22,No
+12,Induction Cooktop,Home Appliances,19,2024-06,102,44,No
+12,Induction Cooktop,Home Appliances,16,2024-07,118,33,No
+12,Induction Cooktop,Home Appliances,18,2024-08,97,22,Yes
+12,Induction Cooktop,Home Appliances,17,2024-09,101,23,No
+12,Induction Cooktop,Home Appliances,21,2024-10,111,49,No
+12,Induction Cooktop,Home Appliances,32,2024-11,90,62,Yes
+12,Induction Cooktop,Home Appliances,30,2024-12,103,50,No
+12,Induction Cooktop,Home Appliances,22,2025-01,110,33,No
+12,Induction Cooktop,Home Appliances,23,2025-02,121,30,No
+12,Induction Cooktop,Home Appliances,28,2025-03,102,47,Yes
+12,Induction Cooktop,Home Appliances,24,2025-04,92,35,Yes
+12,Induction Cooktop,Home Appliances,24,2025-05,100,59,No
+12,Induction Cooktop,Home Appliances,17,2025-06,110,25,No
+12,Induction Cooktop,Home Appliances,21,2025-07,96,27,No
+12,Induction Cooktop,Home Appliances,18,2025-08,111,34,No
+12,Induction Cooktop,Home Appliances,24,2025-09,113,33,No
+12,Induction Cooktop,Home Appliances,30,2025-10,93,58,Yes
+13,Dishwasher Tablet (pk),Home Appliances,134,2024-01,19,180,No
+13,Dishwasher Tablet (pk),Home Appliances,112,2024-02,21,183,No
+13,Dishwasher Tablet (pk),Home Appliances,87,2024-03,19,116,No
+13,Dishwasher Tablet (pk),Home Appliances,94,2024-04,20,183,No
+13,Dishwasher Tablet (pk),Home Appliances,113,2024-05,18,170,No
+13,Dishwasher Tablet (pk),Home Appliances,135,2024-06,17,238,Yes
+13,Dishwasher Tablet (pk),Home Appliances,117,2024-07,20,249,No
+13,Dishwasher Tablet (pk),Home Appliances,133,2024-08,14,156,Yes
+13,Dishwasher Tablet (pk),Home Appliances,124,2024-09,19,194,No
+13,Dishwasher Tablet (pk),Home Appliances,108,2024-10,20,130,No
+13,Dishwasher Tablet (pk),Home Appliances,188,2024-11,17,272,Yes
+13,Dishwasher Tablet (pk),Home Appliances,211,2024-12,19,406,Yes
+13,Dishwasher Tablet (pk),Home Appliances,145,2025-01,16,352,Yes
+13,Dishwasher Tablet (pk),Home Appliances,109,2025-02,19,203,No
+13,Dishwasher Tablet (pk),Home Appliances,160,2025-03,19,331,Yes
+13,Dishwasher Tablet (pk),Home Appliances,107,2025-04,21,191,No
+13,Dishwasher Tablet (pk),Home Appliances,146,2025-05,18,354,No
+13,Dishwasher Tablet (pk),Home Appliances,115,2025-06,19,218,Yes
+13,Dishwasher Tablet (pk),Home Appliances,89,2025-07,21,185,No
+13,Dishwasher Tablet (pk),Home Appliances,161,2025-08,20,284,Yes
+13,Dishwasher Tablet (pk),Home Appliances,142,2025-09,21,220,No
+13,Dishwasher Tablet (pk),Home Appliances,111,2025-10,20,215,No
+14,Water Purifier,Home Appliances,16,2024-01,186,19,No
+14,Water Purifier,Home Appliances,19,2024-02,175,29,Yes
+14,Water Purifier,Home Appliances,17,2024-03,201,26,No
+14,Water Purifier,Home Appliances,19,2024-04,196,22,Yes
+14,Water Purifier,Home Appliances,23,2024-05,164,56,Yes
+14,Water Purifier,Home Appliances,18,2024-06,213,29,No
+14,Water Purifier,Home Appliances,14,2024-07,212,25,No
+14,Water Purifier,Home Appliances,22,2024-08,206,37,Yes
+14,Water Purifier,Home Appliances,19,2024-09,195,27,No
+14,Water Purifier,Home Appliances,17,2024-10,180,26,No
+14,Water Purifier,Home Appliances,19,2024-11,189,22,No
+14,Water Purifier,Home Appliances,27,2024-12,195,55,Yes
+14,Water Purifier,Home Appliances,20,2025-01,203,34,Yes
+14,Water Purifier,Home Appliances,20,2025-02,217,35,No
+14,Water Purifier,Home Appliances,14,2025-03,204,35,No
+14,Water Purifier,Home Appliances,20,2025-04,186,40,No
+14,Water Purifier,Home Appliances,18,2025-05,204,26,No
+14,Water Purifier,Home Appliances,14,2025-06,184,19,No
+14,Water Purifier,Home Appliances,24,2025-07,159,56,Yes
+14,Water Purifier,Home Appliances,22,2025-08,188,48,Yes
+14,Water Purifier,Home Appliances,16,2025-09,208,36,No
+14,Water Purifier,Home Appliances,17,2025-10,186,31,No
+15,Air Purifier,Home Appliances,15,2024-01,183,18,No
+15,Air Purifier,Home Appliances,12,2024-02,195,15,No
+15,Air Purifier,Home Appliances,14,2024-03,196,32,No
+15,Air Purifier,Home Appliances,15,2024-04,166,25,Yes
+15,Air Purifier,Home Appliances,13,2024-05,174,27,No
+15,Air Purifier,Home Appliances,17,2024-06,137,21,Yes
+15,Air Purifier,Home Appliances,12,2024-07,194,21,No
+15,Air Purifier,Home Appliances,14,2024-08,183,22,No
+15,Air Purifier,Home Appliances,14,2024-09,187,21,No
+15,Air Purifier,Home Appliances,16,2024-10,195,32,No
+15,Air Purifier,Home Appliances,26,2024-11,178,54,Yes
+15,Air Purifier,Home Appliances,21,2024-12,187,45,No
+15,Air Purifier,Home Appliances,18,2025-01,164,42,No
+15,Air Purifier,Home Appliances,16,2025-02,159,20,No
+15,Air Purifier,Home Appliances,14,2025-03,172,19,No
+15,Air Purifier,Home Appliances,15,2025-04,193,27,No
+15,Air Purifier,Home Appliances,20,2025-05,153,40,Yes
+15,Air Purifier,Home Appliances,14,2025-06,169,26,No
+15,Air Purifier,Home Appliances,17,2025-07,149,42,Yes
+15,Air Purifier,Home Appliances,14,2025-08,172,34,No
+15,Air Purifier,Home Appliances,17,2025-09,162,35,No
+15,Air Purifier,Home Appliances,15,2025-10,160,31,No
+16,Wireless Earbuds,Electronics,67,2024-01,44,106,No
+16,Wireless Earbuds,Electronics,95,2024-02,41,233,Yes
+16,Wireless Earbuds,Electronics,57,2024-03,52,123,No
+16,Wireless Earbuds,Electronics,85,2024-04,37,185,Yes
+16,Wireless Earbuds,Electronics,76,2024-05,51,113,No
+16,Wireless Earbuds,Electronics,72,2024-06,55,125,No
+16,Wireless Earbuds,Electronics,91,2024-07,45,188,No
+16,Wireless Earbuds,Electronics,67,2024-08,46,138,No
+16,Wireless Earbuds,Electronics,69,2024-09,51,168,No
+16,Wireless Earbuds,Electronics,81,2024-10,45,196,No
+16,Wireless Earbuds,Electronics,104,2024-11,48,172,No
+16,Wireless Earbuds,Electronics,135,2024-12,46,226,No
+16,Wireless Earbuds,Electronics,79,2025-01,39,159,Yes
+16,Wireless Earbuds,Electronics,95,2025-02,47,129,Yes
+16,Wireless Earbuds,Electronics,107,2025-03,48,232,Yes
+16,Wireless Earbuds,Electronics,68,2025-04,50,78,No
+16,Wireless Earbuds,Electronics,86,2025-05,54,191,No
+16,Wireless Earbuds,Electronics,68,2025-06,49,87,No
+16,Wireless Earbuds,Electronics,85,2025-07,51,117,No
+16,Wireless Earbuds,Electronics,70,2025-08,49,134,No
+16,Wireless Earbuds,Electronics,88,2025-09,46,135,No
+16,Wireless Earbuds,Electronics,73,2025-10,48,88,No
+17,USB Hub,Electronics,74,2024-01,28,144,No
+17,USB Hub,Electronics,95,2024-02,28,110,Yes
+17,USB Hub,Electronics,64,2024-03,29,92,No
+17,USB Hub,Electronics,122,2024-04,23,254,Yes
+17,USB Hub,Electronics,73,2024-05,29,114,No
+17,USB Hub,Electronics,72,2024-06,29,115,No
+17,USB Hub,Electronics,94,2024-07,23,178,Yes
+17,USB Hub,Electronics,99,2024-08,30,137,No
+17,USB Hub,Electronics,74,2024-09,27,147,No
+17,USB Hub,Electronics,79,2024-10,30,190,No
+17,USB Hub,Electronics,114,2024-11,26,239,No
+17,USB Hub,Electronics,141,2024-12,32,313,No
+17,USB Hub,Electronics,88,2025-01,28,107,No
+17,USB Hub,Electronics,76,2025-02,32,171,No
+17,USB Hub,Electronics,109,2025-03,27,132,Yes
+17,USB Hub,Electronics,81,2025-04,26,107,No
+17,USB Hub,Electronics,120,2025-05,26,163,Yes
+17,USB Hub,Electronics,95,2025-06,31,171,No
+17,USB Hub,Electronics,107,2025-07,29,152,No
+17,USB Hub,Electronics,111,2025-08,32,223,No
+17,USB Hub,Electronics,97,2025-09,27,117,No
+17,USB Hub,Electronics,92,2025-10,26,161,No
+18,Portable Charger,Electronics,114,2024-01,38,181,Yes
+18,Portable Charger,Electronics,114,2024-02,36,218,Yes
+18,Portable Charger,Electronics,93,2024-03,38,166,No
+18,Portable Charger,Electronics,110,2024-04,42,186,No
+18,Portable Charger,Electronics,105,2024-05,37,250,No
+18,Portable Charger,Electronics,102,2024-06,36,202,No
+18,Portable Charger,Electronics,93,2024-07,41,196,No
+18,Portable Charger,Electronics,91,2024-08,43,130,No
+18,Portable Charger,Electronics,87,2024-09,43,200,No
+18,Portable Charger,Electronics,99,2024-10,39,230,No
+18,Portable Charger,Electronics,130,2024-11,38,208,No
+18,Portable Charger,Electronics,132,2024-12,40,217,No
+18,Portable Charger,Electronics,118,2025-01,33,258,Yes
+18,Portable Charger,Electronics,101,2025-02,36,175,No
+18,Portable Charger,Electronics,77,2025-03,37,103,No
+18,Portable Charger,Electronics,96,2025-04,39,217,No
+18,Portable Charger,Electronics,98,2025-05,38,192,No
+18,Portable Charger,Electronics,91,2025-06,41,121,No
+18,Portable Charger,Electronics,124,2025-07,35,252,No
+18,Portable Charger,Electronics,123,2025-08,39,274,No
+18,Portable Charger,Electronics,117,2025-09,36,173,Yes
+18,Portable Charger,Electronics,117,2025-10,35,282,No
+19,Bluetooth Speaker,Electronics,50,2024-01,52,87,No
+19,Bluetooth Speaker,Electronics,51,2024-02,65,92,No
+19,Bluetooth Speaker,Electronics,51,2024-03,53,127,No
+19,Bluetooth Speaker,Electronics,53,2024-04,66,129,No
+19,Bluetooth Speaker,Electronics,78,2024-05,61,135,No
+19,Bluetooth Speaker,Electronics,73,2024-06,53,83,Yes
+19,Bluetooth Speaker,Electronics,78,2024-07,56,108,No
+19,Bluetooth Speaker,Electronics,81,2024-08,61,100,No
+19,Bluetooth Speaker,Electronics,65,2024-09,61,151,No
+19,Bluetooth Speaker,Electronics,102,2024-10,57,210,Yes
+19,Bluetooth Speaker,Electronics,114,2024-11,57,130,Yes
+19,Bluetooth Speaker,Electronics,108,2024-12,65,221,No
+19,Bluetooth Speaker,Electronics,65,2025-01,55,107,No
+19,Bluetooth Speaker,Electronics,90,2025-02,48,105,Yes
+19,Bluetooth Speaker,Electronics,60,2025-03,66,139,No
+19,Bluetooth Speaker,Electronics,70,2025-04,63,149,No
+19,Bluetooth Speaker,Electronics,70,2025-05,64,109,No
+19,Bluetooth Speaker,Electronics,77,2025-06,61,167,No
+19,Bluetooth Speaker,Electronics,89,2025-07,54,166,Yes
+19,Bluetooth Speaker,Electronics,82,2025-08,49,170,Yes
+19,Bluetooth Speaker,Electronics,69,2025-09,57,99,No
+19,Bluetooth Speaker,Electronics,70,2025-10,57,84,No
+20,Smart Watch,Electronics,38,2024-01,153,75,No
+20,Smart Watch,Electronics,44,2024-02,135,78,Yes
+20,Smart Watch,Electronics,34,2024-03,132,55,No
+20,Smart Watch,Electronics,42,2024-04,145,78,No
+20,Smart Watch,Electronics,60,2024-05,147,146,Yes
+20,Smart Watch,Electronics,37,2024-06,132,41,No
+20,Smart Watch,Electronics,52,2024-07,154,75,No
+20,Smart Watch,Electronics,37,2024-08,164,89,No
+20,Smart Watch,Electronics,36,2024-09,144,64,No
+20,Smart Watch,Electronics,62,2024-10,122,115,Yes
+20,Smart Watch,Electronics,57,2024-11,142,120,No
+20,Smart Watch,Electronics,61,2024-12,141,78,No
+20,Smart Watch,Electronics,46,2025-01,131,96,Yes
+20,Smart Watch,Electronics,37,2025-02,135,54,No
+20,Smart Watch,Electronics,55,2025-03,137,64,Yes
+20,Smart Watch,Electronics,50,2025-04,154,97,No
+20,Smart Watch,Electronics,52,2025-05,160,74,No
+20,Smart Watch,Electronics,59,2025-06,134,139,Yes
+20,Smart Watch,Electronics,43,2025-07,144,94,No
+20,Smart Watch,Electronics,51,2025-08,141,86,No
+20,Smart Watch,Electronics,38,2025-09,155,75,No
+20,Smart Watch,Electronics,50,2025-10,147,67,No
+21,Webcam,Electronics,48,2024-01,83,67,No
+21,Webcam,Electronics,34,2024-02,71,68,No
+21,Webcam,Electronics,44,2024-03,81,63,No
+21,Webcam,Electronics,50,2024-04,77,90,No
+21,Webcam,Electronics,44,2024-05,88,91,No
+21,Webcam,Electronics,47,2024-06,77,99,No
+21,Webcam,Electronics,63,2024-07,83,81,No
+21,Webcam,Electronics,56,2024-08,71,107,No
+21,Webcam,Electronics,42,2024-09,75,51,No
+21,Webcam,Electronics,49,2024-10,86,76,No
+21,Webcam,Electronics,61,2024-11,74,73,No
+21,Webcam,Electronics,63,2024-12,79,140,No
+21,Webcam,Electronics,46,2025-01,74,107,No
+21,Webcam,Electronics,53,2025-02,69,108,Yes
+21,Webcam,Electronics,69,2025-03,73,121,Yes
+21,Webcam,Electronics,52,2025-04,71,127,No
+21,Webcam,Electronics,58,2025-05,73,80,No
+21,Webcam,Electronics,44,2025-06,80,76,No
+21,Webcam,Electronics,54,2025-07,84,110,No
+21,Webcam,Electronics,63,2025-08,85,90,No
+21,Webcam,Electronics,75,2025-09,69,139,Yes
+21,Webcam,Electronics,58,2025-10,85,114,No
+22,Keyboard,Electronics,65,2024-01,61,143,Yes
+22,Keyboard,Electronics,57,2024-02,53,91,Yes
+22,Keyboard,Electronics,58,2024-03,62,109,No
+22,Keyboard,Electronics,71,2024-04,59,129,Yes
+22,Keyboard,Electronics,59,2024-05,76,147,No
+22,Keyboard,Electronics,50,2024-06,75,120,No
+22,Keyboard,Electronics,69,2024-07,63,113,No
+22,Keyboard,Electronics,90,2024-08,69,137,Yes
+22,Keyboard,Electronics,55,2024-09,62,74,No
+22,Keyboard,Electronics,60,2024-10,72,148,No
+22,Keyboard,Electronics,84,2024-11,71,108,No
+22,Keyboard,Electronics,123,2024-12,67,267,Yes
+22,Keyboard,Electronics,53,2025-01,64,88,No
+22,Keyboard,Electronics,47,2025-02,63,56,No
+22,Keyboard,Electronics,46,2025-03,61,113,No
+22,Keyboard,Electronics,69,2025-04,70,118,No
+22,Keyboard,Electronics,63,2025-05,66,108,No
+22,Keyboard,Electronics,63,2025-06,62,88,No
+22,Keyboard,Electronics,70,2025-07,71,92,No
+22,Keyboard,Electronics,62,2025-08,65,155,Yes
+22,Keyboard,Electronics,65,2025-09,62,161,No
+22,Keyboard,Electronics,58,2025-10,65,74,No
+23,Gaming Mouse,Electronics,45,2024-01,52,93,No
+23,Gaming Mouse,Electronics,50,2024-02,49,125,No
+23,Gaming Mouse,Electronics,55,2024-03,59,84,No
+23,Gaming Mouse,Electronics,60,2024-04,57,102,No
+23,Gaming Mouse,Electronics,71,2024-05,50,123,No
+23,Gaming Mouse,Electronics,57,2024-06,51,96,No
+23,Gaming Mouse,Electronics,72,2024-07,59,157,No
+23,Gaming Mouse,Electronics,61,2024-08,48,89,Yes
+23,Gaming Mouse,Electronics,53,2024-09,58,98,No
+23,Gaming Mouse,Electronics,95,2024-10,41,211,Yes
+23,Gaming Mouse,Electronics,80,2024-11,61,100,No
+23,Gaming Mouse,Electronics,91,2024-12,56,208,No
+23,Gaming Mouse,Electronics,56,2025-01,50,73,No
+23,Gaming Mouse,Electronics,62,2025-02,51,102,Yes
+23,Gaming Mouse,Electronics,62,2025-03,54,146,No
+23,Gaming Mouse,Electronics,93,2025-04,51,159,Yes
+23,Gaming Mouse,Electronics,74,2025-05,52,85,No
+23,Gaming Mouse,Electronics,92,2025-06,49,216,Yes
+23,Gaming Mouse,Electronics,73,2025-07,57,87,No
+23,Gaming Mouse,Electronics,59,2025-08,55,126,No
+23,Gaming Mouse,Electronics,70,2025-09,47,147,Yes
+23,Gaming Mouse,Electronics,60,2025-10,49,67,No
+24,HDMI Cable,Electronics,145,2024-01,14,230,Yes
+24,HDMI Cable,Electronics,113,2024-02,16,154,No
+24,HDMI Cable,Electronics,149,2024-03,12,219,Yes
+24,HDMI Cable,Electronics,108,2024-04,13,265,No
+24,HDMI Cable,Electronics,157,2024-05,14,218,Yes
+24,HDMI Cable,Electronics,133,2024-06,14,291,No
+24,HDMI Cable,Electronics,143,2024-07,16,166,No
+24,HDMI Cable,Electronics,150,2024-08,17,226,No
+24,HDMI Cable,Electronics,135,2024-09,17,259,No
+24,HDMI Cable,Electronics,160,2024-10,16,323,No
+24,HDMI Cable,Electronics,161,2024-11,14,386,No
+24,HDMI Cable,Electronics,233,2024-12,13,456,Yes
+24,HDMI Cable,Electronics,147,2025-01,12,344,Yes
+24,HDMI Cable,Electronics,104,2025-02,16,233,No
+24,HDMI Cable,Electronics,135,2025-03,16,322,No
+24,HDMI Cable,Electronics,147,2025-04,14,256,No
+24,HDMI Cable,Electronics,153,2025-05,16,335,No
+24,HDMI Cable,Electronics,120,2025-06,16,224,No
+24,HDMI Cable,Electronics,173,2025-07,17,201,No
+24,HDMI Cable,Electronics,125,2025-08,14,265,No
+24,HDMI Cable,Electronics,123,2025-09,16,222,No
+24,HDMI Cable,Electronics,213,2025-10,14,386,Yes
+25,Phone Stand,Electronics,141,2024-01,11,281,Yes
+25,Phone Stand,Electronics,106,2024-02,10,153,Yes
+25,Phone Stand,Electronics,131,2024-03,11,291,Yes
+25,Phone Stand,Electronics,116,2024-04,11,247,No
+25,Phone Stand,Electronics,107,2024-05,12,171,No
+25,Phone Stand,Electronics,170,2024-06,10,195,Yes
+25,Phone Stand,Electronics,114,2024-07,13,278,No
+25,Phone Stand,Electronics,115,2024-08,12,150,No
+25,Phone Stand,Electronics,137,2024-09,12,237,Yes
+25,Phone Stand,Electronics,147,2024-10,13,284,No
+25,Phone Stand,Electronics,149,2024-11,12,309,No
+25,Phone Stand,Electronics,227,2024-12,11,279,Yes
+25,Phone Stand,Electronics,107,2025-01,12,214,No
+25,Phone Stand,Electronics,105,2025-02,11,198,No
+25,Phone Stand,Electronics,155,2025-03,11,229,Yes
+25,Phone Stand,Electronics,138,2025-04,10,216,Yes
+25,Phone Stand,Electronics,137,2025-05,13,302,No
+25,Phone Stand,Electronics,119,2025-06,12,155,No
+25,Phone Stand,Electronics,132,2025-07,12,162,No
+25,Phone Stand,Electronics,134,2025-08,11,285,No
+25,Phone Stand,Electronics,143,2025-09,13,286,No
+25,Phone Stand,Electronics,148,2025-10,11,248,Yes
+26,Screen Protector,Electronics,134,2024-01,10,255,No
+26,Screen Protector,Electronics,117,2024-02,9,188,No
+26,Screen Protector,Electronics,195,2024-03,7,289,Yes
+26,Screen Protector,Electronics,146,2024-04,9,353,No
+26,Screen Protector,Electronics,162,2024-05,8,376,No
+26,Screen Protector,Electronics,141,2024-06,10,314,No
+26,Screen Protector,Electronics,189,2024-07,8,401,Yes
+26,Screen Protector,Electronics,165,2024-08,9,350,No
+26,Screen Protector,Electronics,141,2024-09,10,276,No
+26,Screen Protector,Electronics,194,2024-10,8,392,No
+26,Screen Protector,Electronics,179,2024-11,10,211,No
+26,Screen Protector,Electronics,224,2024-12,9,324,No
+26,Screen Protector,Electronics,135,2025-01,10,200,No
+26,Screen Protector,Electronics,159,2025-02,8,283,Yes
+26,Screen Protector,Electronics,126,2025-03,8,298,No
+26,Screen Protector,Electronics,169,2025-04,8,283,No
+26,Screen Protector,Electronics,230,2025-05,8,563,Yes
+26,Screen Protector,Electronics,195,2025-06,9,229,No
+26,Screen Protector,Electronics,170,2025-07,9,361,No
+26,Screen Protector,Electronics,163,2025-08,10,329,No
+26,Screen Protector,Electronics,175,2025-09,8,306,No
+26,Screen Protector,Electronics,196,2025-10,10,312,No
+27,Memory Card 64GB,Electronics,104,2024-01,17,147,No
+27,Memory Card 64GB,Electronics,127,2024-02,18,239,No
+27,Memory Card 64GB,Electronics,167,2024-03,16,200,Yes
+27,Memory Card 64GB,Electronics,137,2024-04,20,166,No
+27,Memory Card 64GB,Electronics,141,2024-05,19,188,No
+27,Memory Card 64GB,Electronics,153,2024-06,21,312,No
+27,Memory Card 64GB,Electronics,145,2024-07,19,292,No
+27,Memory Card 64GB,Electronics,121,2024-08,19,220,No
+27,Memory Card 64GB,Electronics,136,2024-09,20,159,No
+27,Memory Card 64GB,Electronics,136,2024-10,20,199,No
+27,Memory Card 64GB,Electronics,170,2024-11,17,367,No
+27,Memory Card 64GB,Electronics,305,2024-12,16,707,Yes
+27,Memory Card 64GB,Electronics,124,2025-01,18,307,No
+27,Memory Card 64GB,Electronics,159,2025-02,14,377,Yes
+27,Memory Card 64GB,Electronics,127,2025-03,19,158,No
+27,Memory Card 64GB,Electronics,159,2025-04,20,260,No
+27,Memory Card 64GB,Electronics,175,2025-05,20,242,No
+27,Memory Card 64GB,Electronics,189,2025-06,17,376,Yes
+27,Memory Card 64GB,Electronics,153,2025-07,20,364,No
+27,Memory Card 64GB,Electronics,216,2025-08,16,333,Yes
+27,Memory Card 64GB,Electronics,233,2025-09,18,302,Yes
+27,Memory Card 64GB,Electronics,143,2025-10,18,336,No
+28,Laptop Sleeve,Electronics,99,2024-01,20,120,Yes
+28,Laptop Sleeve,Electronics,76,2024-02,27,137,No
+28,Laptop Sleeve,Electronics,71,2024-03,28,176,No
+28,Laptop Sleeve,Electronics,85,2024-04,26,113,No
+28,Laptop Sleeve,Electronics,97,2024-05,21,183,Yes
+28,Laptop Sleeve,Electronics,88,2024-06,25,206,No
+28,Laptop Sleeve,Electronics,120,2024-07,22,270,Yes
+28,Laptop Sleeve,Electronics,94,2024-08,25,145,No
+28,Laptop Sleeve,Electronics,93,2024-09,25,162,No
+28,Laptop Sleeve,Electronics,92,2024-10,24,208,No
+28,Laptop Sleeve,Electronics,96,2024-11,24,201,No
+28,Laptop Sleeve,Electronics,108,2024-12,27,155,No
+28,Laptop Sleeve,Electronics,72,2025-01,23,125,No
+28,Laptop Sleeve,Electronics,76,2025-02,26,150,No
+28,Laptop Sleeve,Electronics,112,2025-03,24,223,Yes
+28,Laptop Sleeve,Electronics,91,2025-04,23,142,No
+28,Laptop Sleeve,Electronics,77,2025-05,26,104,No
+28,Laptop Sleeve,Electronics,78,2025-06,27,177,No
+28,Laptop Sleeve,Electronics,101,2025-07,24,209,No
+28,Laptop Sleeve,Electronics,86,2025-08,25,120,No
+28,Laptop Sleeve,Electronics,82,2025-09,22,165,No
+28,Laptop Sleeve,Electronics,110,2025-10,28,239,No
+29,LED Desk Lamp,Electronics,49,2024-01,48,72,No
+29,LED Desk Lamp,Electronics,52,2024-02,42,90,Yes
+29,LED Desk Lamp,Electronics,53,2024-03,45,99,No
+29,LED Desk Lamp,Electronics,61,2024-04,44,77,No
+29,LED Desk Lamp,Electronics,46,2024-05,44,98,No
+29,LED Desk Lamp,Electronics,67,2024-06,40,159,Yes
+29,LED Desk Lamp,Electronics,91,2024-07,40,193,Yes
+29,LED Desk Lamp,Electronics,78,2024-08,42,98,Yes
+29,LED Desk Lamp,Electronics,54,2024-09,47,67,No
+29,LED Desk Lamp,Electronics,49,2024-10,42,86,No
+29,LED Desk Lamp,Electronics,80,2024-11,40,171,Yes
+29,LED Desk Lamp,Electronics,100,2024-12,46,193,Yes
+29,LED Desk Lamp,Electronics,44,2025-01,49,53,No
+29,LED Desk Lamp,Electronics,52,2025-02,42,60,No
+29,LED Desk Lamp,Electronics,58,2025-03,46,133,No
+29,LED Desk Lamp,Electronics,47,2025-04,45,106,No
+29,LED Desk Lamp,Electronics,50,2025-05,46,62,No
+29,LED Desk Lamp,Electronics,87,2025-06,43,165,Yes
+29,LED Desk Lamp,Electronics,77,2025-07,38,168,Yes
+29,LED Desk Lamp,Electronics,68,2025-08,46,117,No
+29,LED Desk Lamp,Electronics,79,2025-09,42,113,Yes
+29,LED Desk Lamp,Electronics,80,2025-10,35,161,Yes
+30,Digital Alarm Clock,Electronics,58,2024-01,24,124,No
+30,Digital Alarm Clock,Electronics,62,2024-02,19,100,Yes
+30,Digital Alarm Clock,Electronics,47,2024-03,22,61,No
+30,Digital Alarm Clock,Electronics,74,2024-04,21,116,No
+30,Digital Alarm Clock,Electronics,59,2024-05,22,115,No
+30,Digital Alarm Clock,Electronics,64,2024-06,18,71,Yes
+30,Digital Alarm Clock,Electronics,59,2024-07,21,74,No
+30,Digital Alarm Clock,Electronics,75,2024-08,21,143,No
+30,Digital Alarm Clock,Electronics,60,2024-09,22,144,No
+30,Digital Alarm Clock,Electronics,61,2024-10,21,120,No
+30,Digital Alarm Clock,Electronics,80,2024-11,20,145,No
+30,Digital Alarm Clock,Electronics,98,2024-12,24,204,No
+30,Digital Alarm Clock,Electronics,80,2025-01,17,135,Yes
+30,Digital Alarm Clock,Electronics,73,2025-02,22,112,Yes
+30,Digital Alarm Clock,Electronics,69,2025-03,24,155,No
+30,Digital Alarm Clock,Electronics,70,2025-04,19,82,No
+30,Digital Alarm Clock,Electronics,59,2025-05,21,115,No
+30,Digital Alarm Clock,Electronics,58,2025-06,23,95,No
+30,Digital Alarm Clock,Electronics,91,2025-07,18,196,Yes
+30,Digital Alarm Clock,Electronics,61,2025-08,20,97,No
+30,Digital Alarm Clock,Electronics,90,2025-09,21,174,Yes
+30,Digital Alarm Clock,Electronics,90,2025-10,21,209,Yes
+31,Organic Pasta,Groceries,237,2024-01,4,560,No
+31,Organic Pasta,Groceries,280,2024-02,4,364,No
+31,Organic Pasta,Groceries,283,2024-03,4,428,No
+31,Organic Pasta,Groceries,322,2024-04,3,606,Yes
+31,Organic Pasta,Groceries,334,2024-05,4,672,No
+31,Organic Pasta,Groceries,332,2024-06,4,565,No
+31,Organic Pasta,Groceries,312,2024-07,4,477,No
+31,Organic Pasta,Groceries,321,2024-08,4,712,No
+31,Organic Pasta,Groceries,339,2024-09,4,808,No
+31,Organic Pasta,Groceries,269,2024-10,4,515,No
+31,Organic Pasta,Groceries,329,2024-11,4,687,No
+31,Organic Pasta,Groceries,332,2024-12,4,443,No
+31,Organic Pasta,Groceries,254,2025-01,4,596,No
+31,Organic Pasta,Groceries,256,2025-02,4,291,No
+31,Organic Pasta,Groceries,324,2025-03,4,511,No
+31,Organic Pasta,Groceries,300,2025-04,4,461,No
+31,Organic Pasta,Groceries,339,2025-05,4,546,No
+31,Organic Pasta,Groceries,386,2025-06,4,670,No
+31,Organic Pasta,Groceries,395,2025-07,3,714,Yes
+31,Organic Pasta,Groceries,400,2025-08,3,657,Yes
+31,Organic Pasta,Groceries,263,2025-09,4,568,No
+31,Organic Pasta,Groceries,331,2025-10,4,807,Yes
+32,Olive Oil,Groceries,330,2024-01,12,818,Yes
+32,Olive Oil,Groceries,283,2024-02,12,446,Yes
+32,Olive Oil,Groceries,332,2024-03,10,719,Yes
+32,Olive Oil,Groceries,250,2024-04,13,381,No
+32,Olive Oil,Groceries,240,2024-05,11,283,No
+32,Olive Oil,Groceries,248,2024-06,12,608,No
+32,Olive Oil,Groceries,280,2024-07,12,536,No
+32,Olive Oil,Groceries,280,2024-08,11,553,No
+32,Olive Oil,Groceries,253,2024-09,12,630,No
+32,Olive Oil,Groceries,262,2024-10,13,497,No
+32,Olive Oil,Groceries,247,2024-11,12,408,No
+32,Olive Oil,Groceries,301,2024-12,11,560,No
+32,Olive Oil,Groceries,297,2025-01,11,705,No
+32,Olive Oil,Groceries,259,2025-02,13,600,No
+32,Olive Oil,Groceries,298,2025-03,11,380,No
+32,Olive Oil,Groceries,249,2025-04,13,580,No
+32,Olive Oil,Groceries,249,2025-05,13,435,No
+32,Olive Oil,Groceries,285,2025-06,13,658,No
+32,Olive Oil,Groceries,300,2025-07,12,450,No
+32,Olive Oil,Groceries,331,2025-08,11,543,No
+32,Olive Oil,Groceries,276,2025-09,12,527,No
+32,Olive Oil,Groceries,405,2025-10,12,879,Yes
+33,Granola,Groceries,142,2024-01,5,326,Yes
+33,Granola,Groceries,144,2024-02,5,338,No
+33,Granola,Groceries,154,2024-03,4,266,No
+33,Granola,Groceries,142,2024-04,5,340,No
+33,Granola,Groceries,142,2024-05,4,293,No
+33,Granola,Groceries,177,2024-06,4,284,Yes
+33,Granola,Groceries,145,2024-07,5,202,No
+33,Granola,Groceries,125,2024-08,6,312,No
+33,Granola,Groceries,156,2024-09,5,236,No
+33,Granola,Groceries,145,2024-10,4,329,No
+33,Granola,Groceries,128,2024-11,5,276,No
+33,Granola,Groceries,244,2024-12,5,478,Yes
+33,Granola,Groceries,153,2025-01,4,256,Yes
+33,Granola,Groceries,128,2025-02,4,161,No
+33,Granola,Groceries,166,2025-03,5,199,No
+33,Granola,Groceries,145,2025-04,6,220,No
+33,Granola,Groceries,190,2025-05,5,222,Yes
+33,Granola,Groceries,147,2025-06,4,222,No
+33,Granola,Groceries,154,2025-07,5,343,No
+33,Granola,Groceries,155,2025-08,6,367,No
+33,Granola,Groceries,146,2025-09,5,207,No
+33,Granola,Groceries,165,2025-10,5,321,No
+34,Quinoa,Groceries,184,2024-01,6,234,No
+34,Quinoa,Groceries,176,2024-02,7,304,No
+34,Quinoa,Groceries,256,2024-03,5,368,Yes
+34,Quinoa,Groceries,208,2024-04,6,463,No
+34,Quinoa,Groceries,198,2024-05,6,257,No
+34,Quinoa,Groceries,181,2024-06,6,325,No
+34,Quinoa,Groceries,188,2024-07,6,372,No
+34,Quinoa,Groceries,199,2024-08,5,361,Yes
+34,Quinoa,Groceries,176,2024-09,5,368,No
+34,Quinoa,Groceries,205,2024-10,5,227,No
+34,Quinoa,Groceries,220,2024-11,6,339,No
+34,Quinoa,Groceries,293,2024-12,5,451,Yes
+34,Quinoa,Groceries,212,2025-01,6,362,No
+34,Quinoa,Groceries,178,2025-02,7,436,No
+34,Quinoa,Groceries,210,2025-03,5,376,No
+34,Quinoa,Groceries,207,2025-04,6,432,No
+34,Quinoa,Groceries,183,2025-05,5,384,No
+34,Quinoa,Groceries,244,2025-06,6,528,No
+34,Quinoa,Groceries,246,2025-07,7,373,No
+34,Quinoa,Groceries,243,2025-08,5,486,No
+34,Quinoa,Groceries,192,2025-09,5,468,No
+34,Quinoa,Groceries,189,2025-10,6,329,No
+35,Honey,Groceries,107,2024-01,7,173,No
+35,Honey,Groceries,124,2024-02,7,209,No
+35,Honey,Groceries,134,2024-03,9,187,No
+35,Honey,Groceries,119,2024-04,8,278,No
+35,Honey,Groceries,134,2024-05,7,261,No
+35,Honey,Groceries,110,2024-06,8,221,No
+35,Honey,Groceries,130,2024-07,8,260,No
+35,Honey,Groceries,144,2024-08,8,199,No
+35,Honey,Groceries,113,2024-09,9,182,No
+35,Honey,Groceries,101,2024-10,7,184,No
+35,Honey,Groceries,151,2024-11,7,237,Yes
+35,Honey,Groceries,123,2024-12,7,207,No
+35,Honey,Groceries,115,2025-01,8,212,No
+35,Honey,Groceries,99,2025-02,8,173,No
+35,Honey,Groceries,127,2025-03,9,260,No
+35,Honey,Groceries,157,2025-04,8,387,Yes
+35,Honey,Groceries,110,2025-05,7,240,No
+35,Honey,Groceries,116,2025-06,9,171,No
+35,Honey,Groceries,136,2025-07,7,297,No
+35,Honey,Groceries,134,2025-08,8,217,No
+35,Honey,Groceries,175,2025-09,7,400,Yes
+35,Honey,Groceries,142,2025-10,7,312,No
+36,Peanut Butter,Groceries,229,2024-01,5,380,No
+36,Peanut Butter,Groceries,197,2024-02,5,280,No
+36,Peanut Butter,Groceries,296,2024-03,5,350,Yes
+36,Peanut Butter,Groceries,287,2024-04,6,631,No
+36,Peanut Butter,Groceries,265,2024-05,6,649,No
+36,Peanut Butter,Groceries,273,2024-06,4,354,Yes
+36,Peanut Butter,Groceries,316,2024-07,5,603,No
+36,Peanut Butter,Groceries,308,2024-08,5,613,No
+36,Peanut Butter,Groceries,270,2024-09,5,395,No
+36,Peanut Butter,Groceries,297,2024-10,5,697,Yes
+36,Peanut Butter,Groceries,226,2024-11,5,295,No
+36,Peanut Butter,Groceries,308,2024-12,4,532,No
+36,Peanut Butter,Groceries,287,2025-01,5,529,No
+36,Peanut Butter,Groceries,248,2025-02,5,509,No
+36,Peanut Butter,Groceries,240,2025-03,4,535,No
+36,Peanut Butter,Groceries,267,2025-04,5,455,No
+36,Peanut Butter,Groceries,243,2025-05,4,419,No
+36,Peanut Butter,Groceries,233,2025-06,5,531,No
+36,Peanut Butter,Groceries,336,2025-07,6,771,No
+36,Peanut Butter,Groceries,341,2025-08,5,469,No
+36,Peanut Butter,Groceries,316,2025-09,6,662,No
+36,Peanut Butter,Groceries,263,2025-10,6,385,No
+37,Instant Oats,Groceries,310,2024-01,3,373,No
+37,Instant Oats,Groceries,354,2024-02,3,484,No
+37,Instant Oats,Groceries,365,2024-03,3,884,No
+37,Instant Oats,Groceries,322,2024-04,3,795,No
+37,Instant Oats,Groceries,296,2024-05,3,523,No
+37,Instant Oats,Groceries,307,2024-06,3,613,No
+37,Instant Oats,Groceries,326,2024-07,3,617,No
+37,Instant Oats,Groceries,357,2024-08,3,399,No
+37,Instant Oats,Groceries,311,2024-09,3,745,No
+37,Instant Oats,Groceries,329,2024-10,3,464,No
+37,Instant Oats,Groceries,390,2024-11,3,827,No
+37,Instant Oats,Groceries,370,2024-12,3,422,No
+37,Instant Oats,Groceries,337,2025-01,3,427,No
+37,Instant Oats,Groceries,460,2025-02,3,535,Yes
+37,Instant Oats,Groceries,321,2025-03,3,529,No
+37,Instant Oats,Groceries,390,2025-04,3,948,No
+37,Instant Oats,Groceries,338,2025-05,3,744,No
+37,Instant Oats,Groceries,366,2025-06,3,586,No
+37,Instant Oats,Groceries,356,2025-07,3,487,No
+37,Instant Oats,Groceries,324,2025-08,3,586,No
+37,Instant Oats,Groceries,369,2025-09,2,854,Yes
+37,Instant Oats,Groceries,385,2025-10,3,737,No
+38,Green Tea (pk),Groceries,195,2024-01,7,356,No
+38,Green Tea (pk),Groceries,176,2024-02,7,281,No
+38,Green Tea (pk),Groceries,234,2024-03,8,550,No
+38,Green Tea (pk),Groceries,254,2024-04,7,352,Yes
+38,Green Tea (pk),Groceries,189,2024-05,7,296,No
+38,Green Tea (pk),Groceries,192,2024-06,8,230,No
+38,Green Tea (pk),Groceries,272,2024-07,6,492,No
+38,Green Tea (pk),Groceries,251,2024-08,7,570,No
+38,Green Tea (pk),Groceries,222,2024-09,7,484,No
+38,Green Tea (pk),Groceries,174,2024-10,7,405,No
+38,Green Tea (pk),Groceries,202,2024-11,7,342,No
+38,Green Tea (pk),Groceries,208,2024-12,6,452,No
+38,Green Tea (pk),Groceries,194,2025-01,6,478,Yes
+38,Green Tea (pk),Groceries,188,2025-02,7,287,No
+38,Green Tea (pk),Groceries,175,2025-03,7,371,No
+38,Green Tea (pk),Groceries,193,2025-04,8,391,No
+38,Green Tea (pk),Groceries,254,2025-05,7,430,No
+38,Green Tea (pk),Groceries,213,2025-06,7,447,No
+38,Green Tea (pk),Groceries,220,2025-07,8,356,No
+38,Green Tea (pk),Groceries,266,2025-08,8,659,No
+38,Green Tea (pk),Groceries,211,2025-09,7,407,No
+38,Green Tea (pk),Groceries,178,2025-10,7,331,No
+39,Brown Rice,Groceries,224,2024-01,4,491,No
+39,Brown Rice,Groceries,304,2024-02,4,590,Yes
+39,Brown Rice,Groceries,291,2024-03,4,629,No
+39,Brown Rice,Groceries,273,2024-04,4,495,No
+39,Brown Rice,Groceries,331,2024-05,4,748,No
+39,Brown Rice,Groceries,310,2024-06,4,541,No
+39,Brown Rice,Groceries,337,2024-07,4,715,No
+39,Brown Rice,Groceries,279,2024-08,4,622,No
+39,Brown Rice,Groceries,263,2024-09,4,413,No
+39,Brown Rice,Groceries,301,2024-10,4,627,No
+39,Brown Rice,Groceries,301,2024-11,4,730,No
+39,Brown Rice,Groceries,309,2024-12,4,410,No
+39,Brown Rice,Groceries,293,2025-01,4,480,No
+39,Brown Rice,Groceries,305,2025-02,4,340,No
+39,Brown Rice,Groceries,335,2025-03,4,574,No
+39,Brown Rice,Groceries,354,2025-04,4,869,Yes
+39,Brown Rice,Groceries,398,2025-05,4,538,Yes
+39,Brown Rice,Groceries,310,2025-06,4,513,No
+39,Brown Rice,Groceries,377,2025-07,4,498,No
+39,Brown Rice,Groceries,297,2025-08,4,689,No
+39,Brown Rice,Groceries,326,2025-09,4,473,No
+39,Brown Rice,Groceries,289,2025-10,4,655,No
+40,Almond Milk,Groceries,248,2024-01,3,463,Yes
+40,Almond Milk,Groceries,201,2024-02,4,320,No
+40,Almond Milk,Groceries,214,2024-03,4,455,No
+40,Almond Milk,Groceries,194,2024-04,4,426,No
+40,Almond Milk,Groceries,235,2024-05,4,484,No
+40,Almond Milk,Groceries,204,2024-06,4,331,No
+40,Almond Milk,Groceries,386,2024-07,4,532,Yes
+40,Almond Milk,Groceries,279,2024-08,4,346,No
+40,Almond Milk,Groceries,216,2024-09,4,368,No
+40,Almond Milk,Groceries,190,2024-10,4,347,No
+40,Almond Milk,Groceries,286,2024-11,4,610,Yes
+40,Almond Milk,Groceries,265,2024-12,4,420,No
+40,Almond Milk,Groceries,209,2025-01,4,290,No
+40,Almond Milk,Groceries,210,2025-02,4,316,No
+40,Almond Milk,Groceries,269,2025-03,4,324,Yes
+40,Almond Milk,Groceries,349,2025-04,3,689,Yes
+40,Almond Milk,Groceries,234,2025-05,4,262,No
+40,Almond Milk,Groceries,234,2025-06,4,479,No
+40,Almond Milk,Groceries,292,2025-07,4,449,No
+40,Almond Milk,Groceries,280,2025-08,4,648,No
+40,Almond Milk,Groceries,399,2025-09,3,850,Yes
+40,Almond Milk,Groceries,212,2025-10,4,408,No
+41,Protein Bar (pk),Groceries,160,2024-01,19,267,No
+41,Protein Bar (pk),Groceries,155,2024-02,16,225,No
+41,Protein Bar (pk),Groceries,225,2024-03,17,307,Yes
+41,Protein Bar (pk),Groceries,187,2024-04,19,232,No
+41,Protein Bar (pk),Groceries,164,2024-05,16,202,No
+41,Protein Bar (pk),Groceries,194,2024-06,19,331,No
+41,Protein Bar (pk),Groceries,185,2024-07,16,356,Yes
+41,Protein Bar (pk),Groceries,187,2024-08,18,269,No
+41,Protein Bar (pk),Groceries,140,2024-09,19,193,No
+41,Protein Bar (pk),Groceries,170,2024-10,20,190,No
+41,Protein Bar (pk),Groceries,155,2024-11,17,229,No
+41,Protein Bar (pk),Groceries,160,2024-12,17,279,No
+41,Protein Bar (pk),Groceries,165,2025-01,19,337,No
+41,Protein Bar (pk),Groceries,186,2025-02,16,423,No
+41,Protein Bar (pk),Groceries,231,2025-03,18,319,Yes
+41,Protein Bar (pk),Groceries,184,2025-04,19,392,No
+41,Protein Bar (pk),Groceries,151,2025-05,18,245,No
+41,Protein Bar (pk),Groceries,184,2025-06,20,341,No
+41,Protein Bar (pk),Groceries,187,2025-07,17,440,No
+41,Protein Bar (pk),Groceries,208,2025-08,19,361,No
+41,Protein Bar (pk),Groceries,158,2025-09,19,330,No
+41,Protein Bar (pk),Groceries,162,2025-10,18,325,No
+42,Mixed Nuts,Groceries,100,2024-01,15,225,No
+42,Mixed Nuts,Groceries,117,2024-02,13,132,No
+42,Mixed Nuts,Groceries,126,2024-03,13,149,No
+42,Mixed Nuts,Groceries,146,2024-04,14,182,No
+42,Mixed Nuts,Groceries,129,2024-05,15,260,No
+42,Mixed Nuts,Groceries,118,2024-06,13,156,No
+42,Mixed Nuts,Groceries,195,2024-07,12,437,Yes
+42,Mixed Nuts,Groceries,122,2024-08,15,184,No
+42,Mixed Nuts,Groceries,118,2024-09,13,215,No
+42,Mixed Nuts,Groceries,118,2024-10,14,188,No
+42,Mixed Nuts,Groceries,152,2024-11,15,233,No
+42,Mixed Nuts,Groceries,175,2024-12,15,273,No
+42,Mixed Nuts,Groceries,126,2025-01,14,305,No
+42,Mixed Nuts,Groceries,109,2025-02,15,180,No
+42,Mixed Nuts,Groceries,134,2025-03,14,184,No
+42,Mixed Nuts,Groceries,143,2025-04,15,325,No
+42,Mixed Nuts,Groceries,154,2025-05,15,264,No
+42,Mixed Nuts,Groceries,125,2025-06,14,255,No
+42,Mixed Nuts,Groceries,167,2025-07,13,237,No
+42,Mixed Nuts,Groceries,132,2025-08,13,146,No
+42,Mixed Nuts,Groceries,149,2025-09,15,271,No
+42,Mixed Nuts,Groceries,112,2025-10,13,126,No
+43,Dark Chocolate,Groceries,200,2024-01,6,288,No
+43,Dark Chocolate,Groceries,151,2024-02,6,213,No
+43,Dark Chocolate,Groceries,193,2024-03,6,279,No
+43,Dark Chocolate,Groceries,179,2024-04,5,256,No
+43,Dark Chocolate,Groceries,229,2024-05,6,449,No
+43,Dark Chocolate,Groceries,258,2024-06,5,535,Yes
+43,Dark Chocolate,Groceries,191,2024-07,6,344,No
+43,Dark Chocolate,Groceries,236,2024-08,6,468,No
+43,Dark Chocolate,Groceries,211,2024-09,5,332,Yes
+43,Dark Chocolate,Groceries,208,2024-10,5,490,Yes
+43,Dark Chocolate,Groceries,203,2024-11,6,342,No
+43,Dark Chocolate,Groceries,245,2024-12,5,293,No
+43,Dark Chocolate,Groceries,190,2025-01,6,376,No
+43,Dark Chocolate,Groceries,170,2025-02,6,189,No
+43,Dark Chocolate,Groceries,199,2025-03,6,452,No
+43,Dark Chocolate,Groceries,222,2025-04,6,395,No
+43,Dark Chocolate,Groceries,230,2025-05,6,398,No
+43,Dark Chocolate,Groceries,236,2025-06,6,551,No
+43,Dark Chocolate,Groceries,194,2025-07,6,319,No
+43,Dark Chocolate,Groceries,252,2025-08,6,349,No
+43,Dark Chocolate,Groceries,230,2025-09,5,378,No
+43,Dark Chocolate,Groceries,262,2025-10,6,315,Yes
+44,Apple Cider Vinegar,Groceries,114,2024-01,9,195,No
+44,Apple Cider Vinegar,Groceries,130,2024-02,8,207,Yes
+44,Apple Cider Vinegar,Groceries,92,2024-03,9,149,No
+44,Apple Cider Vinegar,Groceries,118,2024-04,9,238,No
+44,Apple Cider Vinegar,Groceries,95,2024-05,9,133,No
+44,Apple Cider Vinegar,Groceries,115,2024-06,9,127,No
+44,Apple Cider Vinegar,Groceries,139,2024-07,10,260,No
+44,Apple Cider Vinegar,Groceries,134,2024-08,8,257,No
+44,Apple Cider Vinegar,Groceries,122,2024-09,10,271,No
+44,Apple Cider Vinegar,Groceries,93,2024-10,9,190,No
+44,Apple Cider Vinegar,Groceries,138,2024-11,8,324,Yes
+44,Apple Cider Vinegar,Groceries,149,2024-12,10,322,No
+44,Apple Cider Vinegar,Groceries,115,2025-01,9,270,No
+44,Apple Cider Vinegar,Groceries,114,2025-02,9,150,No
+44,Apple Cider Vinegar,Groceries,124,2025-03,9,183,No
+44,Apple Cider Vinegar,Groceries,108,2025-04,8,155,No
+44,Apple Cider Vinegar,Groceries,118,2025-05,8,280,No
+44,Apple Cider Vinegar,Groceries,109,2025-06,9,132,No
+44,Apple Cider Vinegar,Groceries,188,2025-07,8,416,Yes
+44,Apple Cider Vinegar,Groceries,138,2025-08,9,203,No
+44,Apple Cider Vinegar,Groceries,150,2025-09,8,205,Yes
+44,Apple Cider Vinegar,Groceries,102,2025-10,9,197,No
+45,Coconut Oil,Groceries,138,2024-01,10,309,No
+45,Coconut Oil,Groceries,143,2024-02,12,195,No
+45,Coconut Oil,Groceries,148,2024-03,10,239,No
+45,Coconut Oil,Groceries,145,2024-04,8,338,Yes
+45,Coconut Oil,Groceries,149,2024-05,10,172,No
+45,Coconut Oil,Groceries,137,2024-06,11,323,No
+45,Coconut Oil,Groceries,151,2024-07,12,357,No
+45,Coconut Oil,Groceries,173,2024-08,12,395,No
+45,Coconut Oil,Groceries,147,2024-09,9,367,Yes
+45,Coconut Oil,Groceries,148,2024-10,11,330,No
+45,Coconut Oil,Groceries,177,2024-11,12,255,No
+45,Coconut Oil,Groceries,159,2024-12,10,204,No
+45,Coconut Oil,Groceries,163,2025-01,10,251,Yes
+45,Coconut Oil,Groceries,125,2025-02,11,140,No
+45,Coconut Oil,Groceries,163,2025-03,10,370,Yes
+45,Coconut Oil,Groceries,150,2025-04,11,296,No
+45,Coconut Oil,Groceries,159,2025-05,12,304,No
+45,Coconut Oil,Groceries,169,2025-06,12,291,No
+45,Coconut Oil,Groceries,163,2025-07,12,232,No
+45,Coconut Oil,Groceries,189,2025-08,11,454,No
+45,Coconut Oil,Groceries,152,2025-09,11,212,No
+45,Coconut Oil,Groceries,223,2025-10,11,469,Yes
+46,Sticky Notes,Office Supplies,235,2024-01,4,408,No
+46,Sticky Notes,Office Supplies,396,2024-02,4,528,Yes
+46,Sticky Notes,Office Supplies,232,2024-03,4,482,No
+46,Sticky Notes,Office Supplies,181,2024-04,4,239,No
+46,Sticky Notes,Office Supplies,193,2024-05,4,261,No
+46,Sticky Notes,Office Supplies,262,2024-06,4,350,Yes
+46,Sticky Notes,Office Supplies,192,2024-07,4,436,Yes
+46,Sticky Notes,Office Supplies,285,2024-08,4,527,No
+46,Sticky Notes,Office Supplies,280,2024-09,4,368,No
+46,Sticky Notes,Office Supplies,248,2024-10,4,593,No
+46,Sticky Notes,Office Supplies,245,2024-11,4,280,Yes
+46,Sticky Notes,Office Supplies,174,2024-12,4,339,No
+46,Sticky Notes,Office Supplies,337,2025-01,4,682,No
+46,Sticky Notes,Office Supplies,311,2025-02,4,728,No
+46,Sticky Notes,Office Supplies,250,2025-03,4,375,No
+46,Sticky Notes,Office Supplies,245,2025-04,4,280,No
+46,Sticky Notes,Office Supplies,268,2025-05,4,613,Yes
+46,Sticky Notes,Office Supplies,255,2025-06,3,572,Yes
+46,Sticky Notes,Office Supplies,190,2025-07,4,232,No
+46,Sticky Notes,Office Supplies,219,2025-08,4,306,No
+46,Sticky Notes,Office Supplies,304,2025-09,4,449,No
+46,Sticky Notes,Office Supplies,251,2025-10,4,328,No
+47,Ballpoint Pens (pk),Office Supplies,249,2024-01,7,611,No
+47,Ballpoint Pens (pk),Office Supplies,249,2024-02,5,378,Yes
+47,Ballpoint Pens (pk),Office Supplies,153,2024-03,6,223,No
+47,Ballpoint Pens (pk),Office Supplies,177,2024-04,5,395,Yes
+47,Ballpoint Pens (pk),Office Supplies,158,2024-05,5,192,Yes
+47,Ballpoint Pens (pk),Office Supplies,133,2024-06,6,251,No
+47,Ballpoint Pens (pk),Office Supplies,171,2024-07,5,223,Yes
+47,Ballpoint Pens (pk),Office Supplies,183,2024-08,6,326,No
+47,Ballpoint Pens (pk),Office Supplies,309,2024-09,5,365,Yes
+47,Ballpoint Pens (pk),Office Supplies,283,2024-10,5,576,Yes
+47,Ballpoint Pens (pk),Office Supplies,208,2024-11,6,320,No
+47,Ballpoint Pens (pk),Office Supplies,243,2024-12,6,394,Yes
+47,Ballpoint Pens (pk),Office Supplies,288,2025-01,5,512,Yes
+47,Ballpoint Pens (pk),Office Supplies,212,2025-02,6,488,No
+47,Ballpoint Pens (pk),Office Supplies,257,2025-03,5,328,Yes
+47,Ballpoint Pens (pk),Office Supplies,197,2025-04,6,265,No
+47,Ballpoint Pens (pk),Office Supplies,218,2025-05,5,310,Yes
+47,Ballpoint Pens (pk),Office Supplies,170,2025-06,5,323,Yes
+47,Ballpoint Pens (pk),Office Supplies,141,2025-07,5,318,Yes
+47,Ballpoint Pens (pk),Office Supplies,264,2025-08,6,343,Yes
+47,Ballpoint Pens (pk),Office Supplies,277,2025-09,6,447,No
+47,Ballpoint Pens (pk),Office Supplies,301,2025-10,6,405,Yes
+48,Highlighters (pk),Office Supplies,282,2024-01,6,409,Yes
+48,Highlighters (pk),Office Supplies,143,2024-02,7,332,No
+48,Highlighters (pk),Office Supplies,153,2024-03,7,329,No
+48,Highlighters (pk),Office Supplies,134,2024-04,6,239,Yes
+48,Highlighters (pk),Office Supplies,155,2024-05,5,222,Yes
+48,Highlighters (pk),Office Supplies,179,2024-06,6,236,Yes
+48,Highlighters (pk),Office Supplies,102,2024-07,7,197,No
+48,Highlighters (pk),Office Supplies,181,2024-08,8,300,No
+48,Highlighters (pk),Office Supplies,173,2024-09,8,198,No
+48,Highlighters (pk),Office Supplies,171,2024-10,7,310,No
+48,Highlighters (pk),Office Supplies,175,2024-11,7,317,No
+48,Highlighters (pk),Office Supplies,115,2024-12,7,132,No
+48,Highlighters (pk),Office Supplies,226,2025-01,6,257,Yes
+48,Highlighters (pk),Office Supplies,168,2025-02,7,196,No
+48,Highlighters (pk),Office Supplies,133,2025-03,7,260,No
+48,Highlighters (pk),Office Supplies,190,2025-04,6,313,Yes
+48,Highlighters (pk),Office Supplies,115,2025-05,7,251,No
+48,Highlighters (pk),Office Supplies,134,2025-06,7,254,No
+48,Highlighters (pk),Office Supplies,106,2025-07,8,126,No
+48,Highlighters (pk),Office Supplies,195,2025-08,6,358,No
+48,Highlighters (pk),Office Supplies,188,2025-09,7,298,No
+48,Highlighters (pk),Office Supplies,257,2025-10,7,378,Yes
+49,Stapler,Office Supplies,100,2024-01,15,154,No
+49,Stapler,Office Supplies,102,2024-02,16,239,No
+49,Stapler,Office Supplies,67,2024-03,16,100,No
+49,Stapler,Office Supplies,55,2024-04,17,116,No
+49,Stapler,Office Supplies,66,2024-05,16,164,No
+49,Stapler,Office Supplies,71,2024-06,12,104,Yes
+49,Stapler,Office Supplies,57,2024-07,15,92,Yes
+49,Stapler,Office Supplies,70,2024-08,17,86,No
+49,Stapler,Office Supplies,136,2024-09,13,235,Yes
+49,Stapler,Office Supplies,83,2024-10,15,146,No
+49,Stapler,Office Supplies,83,2024-11,16,179,No
+49,Stapler,Office Supplies,79,2024-12,15,177,No
+49,Stapler,Office Supplies,84,2025-01,16,93,No
+49,Stapler,Office Supplies,98,2025-02,14,164,No
+49,Stapler,Office Supplies,88,2025-03,15,207,No
+49,Stapler,Office Supplies,65,2025-04,16,134,No
+49,Stapler,Office Supplies,59,2025-05,14,80,No
+49,Stapler,Office Supplies,67,2025-06,14,143,Yes
+49,Stapler,Office Supplies,51,2025-07,15,91,No
+49,Stapler,Office Supplies,90,2025-08,14,154,No
+49,Stapler,Office Supplies,89,2025-09,14,166,No
+49,Stapler,Office Supplies,91,2025-10,16,193,No
+50,Scissors,Office Supplies,143,2024-01,8,322,No
+50,Scissors,Office Supplies,143,2024-02,8,223,Yes
+50,Scissors,Office Supplies,107,2024-03,7,238,No
+50,Scissors,Office Supplies,88,2024-04,7,218,Yes
+50,Scissors,Office Supplies,108,2024-05,6,124,Yes
+50,Scissors,Office Supplies,79,2024-06,8,98,No
+50,Scissors,Office Supplies,70,2024-07,7,106,No
+50,Scissors,Office Supplies,137,2024-08,8,337,Yes
+50,Scissors,Office Supplies,121,2024-09,8,142,No
+50,Scissors,Office Supplies,127,2024-10,7,221,No
+50,Scissors,Office Supplies,104,2024-11,7,151,No
+50,Scissors,Office Supplies,130,2024-12,7,230,Yes
+50,Scissors,Office Supplies,124,2025-01,8,276,No
+50,Scissors,Office Supplies,148,2025-02,6,263,Yes
+50,Scissors,Office Supplies,91,2025-03,9,149,No
+50,Scissors,Office Supplies,122,2025-04,8,186,Yes
+50,Scissors,Office Supplies,129,2025-05,7,238,Yes
+50,Scissors,Office Supplies,82,2025-06,7,137,No
+50,Scissors,Office Supplies,77,2025-07,7,189,No
+50,Scissors,Office Supplies,123,2025-08,8,147,No
+50,Scissors,Office Supplies,117,2025-09,8,229,No
+50,Scissors,Office Supplies,133,2025-10,9,161,No
+51,Tape Dispenser,Office Supplies,106,2024-01,9,176,No
+51,Tape Dispenser,Office Supplies,125,2024-02,9,182,Yes
+51,Tape Dispenser,Office Supplies,77,2024-03,8,129,No
+51,Tape Dispenser,Office Supplies,77,2024-04,9,92,No
+51,Tape Dispenser,Office Supplies,61,2024-05,9,80,No
+51,Tape Dispenser,Office Supplies,55,2024-06,10,93,No
+51,Tape Dispenser,Office Supplies,66,2024-07,8,124,No
+51,Tape Dispenser,Office Supplies,91,2024-08,8,193,No
+51,Tape Dispenser,Office Supplies,97,2024-09,10,227,No
+51,Tape Dispenser,Office Supplies,115,2024-10,10,229,No
+51,Tape Dispenser,Office Supplies,81,2024-11,9,174,No
+51,Tape Dispenser,Office Supplies,106,2024-12,8,239,Yes
+51,Tape Dispenser,Office Supplies,123,2025-01,8,228,No
+51,Tape Dispenser,Office Supplies,100,2025-02,10,163,No
+51,Tape Dispenser,Office Supplies,117,2025-03,8,213,Yes
+51,Tape Dispenser,Office Supplies,79,2025-04,9,123,No
+51,Tape Dispenser,Office Supplies,100,2025-05,7,245,Yes
+51,Tape Dispenser,Office Supplies,75,2025-06,9,119,No
+51,Tape Dispenser,Office Supplies,68,2025-07,9,165,No
+51,Tape Dispenser,Office Supplies,106,2025-08,9,156,No
+51,Tape Dispenser,Office Supplies,95,2025-09,10,185,No
+51,Tape Dispenser,Office Supplies,113,2025-10,9,143,No
+52,Correction Fluid,Office Supplies,144,2024-01,3,284,No
+52,Correction Fluid,Office Supplies,140,2024-02,3,261,No
+52,Correction Fluid,Office Supplies,111,2024-03,3,149,No
+52,Correction Fluid,Office Supplies,122,2024-04,3,201,Yes
+52,Correction Fluid,Office Supplies,90,2024-05,3,182,No
+52,Correction Fluid,Office Supplies,90,2024-06,3,128,No
+52,Correction Fluid,Office Supplies,91,2024-07,3,130,Yes
+52,Correction Fluid,Office Supplies,163,2024-08,3,188,Yes
+52,Correction Fluid,Office Supplies,162,2024-09,3,185,No
+52,Correction Fluid,Office Supplies,129,2024-10,3,284,No
+52,Correction Fluid,Office Supplies,110,2024-11,3,212,No
+52,Correction Fluid,Office Supplies,136,2024-12,3,285,Yes
+52,Correction Fluid,Office Supplies,197,2025-01,3,320,No
+52,Correction Fluid,Office Supplies,134,2025-02,3,227,No
+52,Correction Fluid,Office Supplies,148,2025-03,3,209,No
+52,Correction Fluid,Office Supplies,125,2025-04,3,216,Yes
+52,Correction Fluid,Office Supplies,130,2025-05,3,158,No
+52,Correction Fluid,Office Supplies,130,2025-06,3,223,Yes
+52,Correction Fluid,Office Supplies,92,2025-07,3,169,No
+52,Correction Fluid,Office Supplies,196,2025-08,3,258,Yes
+52,Correction Fluid,Office Supplies,164,2025-09,3,263,No
+52,Correction Fluid,Office Supplies,176,2025-10,3,208,No
+53,Notebook A4,Office Supplies,244,2024-01,4,507,No
+53,Notebook A4,Office Supplies,247,2024-02,5,362,No
+53,Notebook A4,Office Supplies,225,2024-03,5,341,No
+53,Notebook A4,Office Supplies,172,2024-04,5,247,No
+53,Notebook A4,Office Supplies,249,2024-05,5,412,Yes
+53,Notebook A4,Office Supplies,202,2024-06,5,299,Yes
+53,Notebook A4,Office Supplies,193,2024-07,5,476,Yes
+53,Notebook A4,Office Supplies,235,2024-08,5,449,No
+53,Notebook A4,Office Supplies,244,2024-09,5,428,No
+53,Notebook A4,Office Supplies,237,2024-10,5,403,No
+53,Notebook A4,Office Supplies,209,2024-11,5,479,No
+53,Notebook A4,Office Supplies,214,2024-12,5,442,No
+53,Notebook A4,Office Supplies,274,2025-01,5,600,No
+53,Notebook A4,Office Supplies,278,2025-02,4,321,No
+53,Notebook A4,Office Supplies,246,2025-03,5,372,No
+53,Notebook A4,Office Supplies,257,2025-04,5,320,Yes
+53,Notebook A4,Office Supplies,210,2025-05,5,429,No
+53,Notebook A4,Office Supplies,238,2025-06,4,463,Yes
+53,Notebook A4,Office Supplies,153,2025-07,5,260,No
+53,Notebook A4,Office Supplies,258,2025-08,5,366,No
+53,Notebook A4,Office Supplies,252,2025-09,5,498,No
+53,Notebook A4,Office Supplies,300,2025-10,4,585,Yes
+54,File Folders (pk),Office Supplies,120,2024-01,9,255,No
+54,File Folders (pk),Office Supplies,132,2024-02,8,317,No
+54,File Folders (pk),Office Supplies,116,2024-03,7,170,Yes
+54,File Folders (pk),Office Supplies,118,2024-04,7,159,Yes
+54,File Folders (pk),Office Supplies,98,2024-05,8,230,Yes
+54,File Folders (pk),Office Supplies,99,2024-06,7,121,Yes
+54,File Folders (pk),Office Supplies,100,2024-07,7,130,Yes
+54,File Folders (pk),Office Supplies,116,2024-08,8,213,No
+54,File Folders (pk),Office Supplies,209,2024-09,8,429,Yes
+54,File Folders (pk),Office Supplies,128,2024-10,9,141,No
+54,File Folders (pk),Office Supplies,147,2024-11,7,284,Yes
+54,File Folders (pk),Office Supplies,113,2024-12,7,175,No
+54,File Folders (pk),Office Supplies,155,2025-01,8,245,No
+54,File Folders (pk),Office Supplies,120,2025-02,7,272,No
+54,File Folders (pk),Office Supplies,124,2025-03,9,154,No
+54,File Folders (pk),Office Supplies,115,2025-04,8,252,No
+54,File Folders (pk),Office Supplies,113,2025-05,6,165,Yes
+54,File Folders (pk),Office Supplies,97,2025-06,7,222,No
+54,File Folders (pk),Office Supplies,99,2025-07,7,185,Yes
+54,File Folders (pk),Office Supplies,150,2025-08,7,185,Yes
+54,File Folders (pk),Office Supplies,134,2025-09,8,181,No
+54,File Folders (pk),Office Supplies,143,2025-10,9,264,No
+55,Desk Organizer,Office Supplies,84,2024-01,21,161,No
+55,Desk Organizer,Office Supplies,62,2024-02,20,95,No
+55,Desk Organizer,Office Supplies,59,2024-03,19,121,No
+55,Desk Organizer,Office Supplies,44,2024-04,18,87,No
+55,Desk Organizer,Office Supplies,60,2024-05,18,129,Yes
+55,Desk Organizer,Office Supplies,64,2024-06,17,87,Yes
+55,Desk Organizer,Office Supplies,48,2024-07,16,110,Yes
+55,Desk Organizer,Office Supplies,54,2024-08,18,132,No
+55,Desk Organizer,Office Supplies,74,2024-09,17,142,No
+55,Desk Organizer,Office Supplies,59,2024-10,19,70,No
+55,Desk Organizer,Office Supplies,60,2024-11,17,112,No
+55,Desk Organizer,Office Supplies,53,2024-12,18,95,Yes
+55,Desk Organizer,Office Supplies,69,2025-01,20,106,No
+55,Desk Organizer,Office Supplies,80,2025-02,20,179,No
+55,Desk Organizer,Office Supplies,64,2025-03,19,103,No
+55,Desk Organizer,Office Supplies,53,2025-04,20,72,No
+55,Desk Organizer,Office Supplies,52,2025-05,20,83,No
+55,Desk Organizer,Office Supplies,55,2025-06,14,120,Yes
+55,Desk Organizer,Office Supplies,54,2025-07,17,117,Yes
+55,Desk Organizer,Office Supplies,64,2025-08,19,154,No
+55,Desk Organizer,Office Supplies,111,2025-09,15,181,Yes
+55,Desk Organizer,Office Supplies,69,2025-10,17,125,No
+56,Whiteboard Marker (pk),Office Supplies,201,2024-01,9,321,Yes
+56,Whiteboard Marker (pk),Office Supplies,138,2024-02,9,322,No
+56,Whiteboard Marker (pk),Office Supplies,128,2024-03,9,259,No
+56,Whiteboard Marker (pk),Office Supplies,170,2024-04,8,411,Yes
+56,Whiteboard Marker (pk),Office Supplies,134,2024-05,9,176,No
+56,Whiteboard Marker (pk),Office Supplies,113,2024-06,9,216,No
+56,Whiteboard Marker (pk),Office Supplies,90,2024-07,9,115,No
+56,Whiteboard Marker (pk),Office Supplies,133,2024-08,9,283,No
+56,Whiteboard Marker (pk),Office Supplies,223,2024-09,7,518,Yes
+56,Whiteboard Marker (pk),Office Supplies,218,2024-10,8,264,Yes
+56,Whiteboard Marker (pk),Office Supplies,160,2024-11,9,265,No
+56,Whiteboard Marker (pk),Office Supplies,110,2024-12,9,144,No
+56,Whiteboard Marker (pk),Office Supplies,189,2025-01,9,229,No
+56,Whiteboard Marker (pk),Office Supplies,262,2025-02,9,318,Yes
+56,Whiteboard Marker (pk),Office Supplies,148,2025-03,9,334,No
+56,Whiteboard Marker (pk),Office Supplies,118,2025-04,10,285,No
+56,Whiteboard Marker (pk),Office Supplies,138,2025-05,8,339,No
+56,Whiteboard Marker (pk),Office Supplies,124,2025-06,8,143,No
+56,Whiteboard Marker (pk),Office Supplies,102,2025-07,9,195,No
+56,Whiteboard Marker (pk),Office Supplies,169,2025-08,10,300,No
+56,Whiteboard Marker (pk),Office Supplies,220,2025-09,10,249,No
+56,Whiteboard Marker (pk),Office Supplies,150,2025-10,10,336,No
+57,Paper Clips (box),Office Supplies,175,2024-01,3,300,No
+57,Paper Clips (box),Office Supplies,179,2024-02,3,211,No
+57,Paper Clips (box),Office Supplies,179,2024-03,3,293,No
+57,Paper Clips (box),Office Supplies,190,2024-04,2,429,Yes
+57,Paper Clips (box),Office Supplies,178,2024-05,3,402,Yes
+57,Paper Clips (box),Office Supplies,140,2024-06,3,271,No
+57,Paper Clips (box),Office Supplies,145,2024-07,3,204,Yes
+57,Paper Clips (box),Office Supplies,181,2024-08,3,246,No
+57,Paper Clips (box),Office Supplies,246,2024-09,3,349,Yes
+57,Paper Clips (box),Office Supplies,165,2024-10,3,284,No
+57,Paper Clips (box),Office Supplies,144,2024-11,3,199,No
+57,Paper Clips (box),Office Supplies,123,2024-12,3,204,No
+57,Paper Clips (box),Office Supplies,306,2025-01,3,399,Yes
+57,Paper Clips (box),Office Supplies,167,2025-02,3,200,No
+57,Paper Clips (box),Office Supplies,219,2025-03,3,535,Yes
+57,Paper Clips (box),Office Supplies,128,2025-04,3,149,No
+57,Paper Clips (box),Office Supplies,144,2025-05,3,289,No
+57,Paper Clips (box),Office Supplies,156,2025-06,3,356,No
+57,Paper Clips (box),Office Supplies,100,2025-07,3,134,No
+57,Paper Clips (box),Office Supplies,161,2025-08,3,294,No
+57,Paper Clips (box),Office Supplies,210,2025-09,3,522,No
+57,Paper Clips (box),Office Supplies,239,2025-10,3,311,No
+58,Ruler 30cm,Office Supplies,156,2024-01,4,188,No
+58,Ruler 30cm,Office Supplies,150,2024-02,4,300,No
+58,Ruler 30cm,Office Supplies,118,2024-03,4,198,No
+58,Ruler 30cm,Office Supplies,101,2024-04,4,136,No
+58,Ruler 30cm,Office Supplies,130,2024-05,4,200,Yes
+58,Ruler 30cm,Office Supplies,87,2024-06,4,108,No
+58,Ruler 30cm,Office Supplies,103,2024-07,4,182,Yes
+58,Ruler 30cm,Office Supplies,175,2024-08,3,384,Yes
+58,Ruler 30cm,Office Supplies,249,2024-09,4,352,Yes
+58,Ruler 30cm,Office Supplies,143,2024-10,4,353,No
+58,Ruler 30cm,Office Supplies,137,2024-11,4,215,No
+58,Ruler 30cm,Office Supplies,108,2024-12,4,206,No
+58,Ruler 30cm,Office Supplies,180,2025-01,4,416,No
+58,Ruler 30cm,Office Supplies,170,2025-02,4,318,Yes
+58,Ruler 30cm,Office Supplies,127,2025-03,4,317,No
+58,Ruler 30cm,Office Supplies,121,2025-04,4,200,No
+58,Ruler 30cm,Office Supplies,95,2025-05,4,231,No
+58,Ruler 30cm,Office Supplies,117,2025-06,4,291,No
+58,Ruler 30cm,Office Supplies,107,2025-07,4,180,Yes
+58,Ruler 30cm,Office Supplies,146,2025-08,4,278,No
+58,Ruler 30cm,Office Supplies,166,2025-09,4,311,No
+58,Ruler 30cm,Office Supplies,140,2025-10,4,299,No
+59,Calculator,Office Supplies,77,2024-01,19,169,No
+59,Calculator,Office Supplies,69,2024-02,22,143,No
+59,Calculator,Office Supplies,70,2024-03,22,149,No
+59,Calculator,Office Supplies,57,2024-04,23,73,No
+59,Calculator,Office Supplies,66,2024-05,19,99,Yes
+59,Calculator,Office Supplies,64,2024-06,19,73,Yes
+59,Calculator,Office Supplies,52,2024-07,22,70,No
+59,Calculator,Office Supplies,61,2024-08,22,121,No
+59,Calculator,Office Supplies,82,2024-09,22,150,No
+59,Calculator,Office Supplies,70,2024-10,24,79,No
+59,Calculator,Office Supplies,67,2024-11,24,157,No
+59,Calculator,Office Supplies,66,2024-12,23,112,No
+59,Calculator,Office Supplies,99,2025-01,23,188,No
+59,Calculator,Office Supplies,73,2025-02,20,101,No
+59,Calculator,Office Supplies,84,2025-03,19,143,Yes
+59,Calculator,Office Supplies,70,2025-04,16,128,Yes
+59,Calculator,Office Supplies,53,2025-05,20,88,No
+59,Calculator,Office Supplies,45,2025-06,24,90,No
+59,Calculator,Office Supplies,53,2025-07,23,128,No
+59,Calculator,Office Supplies,66,2025-08,19,154,No
+59,Calculator,Office Supplies,91,2025-09,22,185,No
+59,Calculator,Office Supplies,96,2025-10,23,240,No
+60,Envelopes (pk),Office Supplies,123,2024-01,5,287,No
+60,Envelopes (pk),Office Supplies,112,2024-02,4,264,No
+60,Envelopes (pk),Office Supplies,93,2024-03,5,120,No
+60,Envelopes (pk),Office Supplies,94,2024-04,5,192,No
+60,Envelopes (pk),Office Supplies,97,2024-05,5,210,No
+60,Envelopes (pk),Office Supplies,81,2024-06,5,113,No
+60,Envelopes (pk),Office Supplies,78,2024-07,6,188,No
+60,Envelopes (pk),Office Supplies,129,2024-08,5,280,No
+60,Envelopes (pk),Office Supplies,162,2024-09,5,267,No
+60,Envelopes (pk),Office Supplies,136,2024-10,5,288,No
+60,Envelopes (pk),Office Supplies,96,2024-11,5,173,No
+60,Envelopes (pk),Office Supplies,130,2024-12,4,185,Yes
+60,Envelopes (pk),Office Supplies,195,2025-01,4,463,Yes
+60,Envelopes (pk),Office Supplies,183,2025-02,5,248,Yes
+60,Envelopes (pk),Office Supplies,105,2025-03,6,165,No
+60,Envelopes (pk),Office Supplies,99,2025-04,4,124,No
+60,Envelopes (pk),Office Supplies,129,2025-05,4,197,Yes
+60,Envelopes (pk),Office Supplies,106,2025-06,5,219,Yes
+60,Envelopes (pk),Office Supplies,108,2025-07,5,216,Yes
+60,Envelopes (pk),Office Supplies,107,2025-08,5,164,No
+60,Envelopes (pk),Office Supplies,230,2025-09,5,359,Yes
+60,Envelopes (pk),Office Supplies,148,2025-10,5,331,No
+61,Yoga Mat,Fitness Equipment,95,2024-01,28,219,No
+61,Yoga Mat,Fitness Equipment,102,2024-02,23,218,No
+61,Yoga Mat,Fitness Equipment,94,2024-03,22,110,Yes
+61,Yoga Mat,Fitness Equipment,73,2024-04,26,167,No
+61,Yoga Mat,Fitness Equipment,62,2024-05,24,141,No
+61,Yoga Mat,Fitness Equipment,86,2024-06,21,167,Yes
+61,Yoga Mat,Fitness Equipment,86,2024-07,25,107,Yes
+61,Yoga Mat,Fitness Equipment,87,2024-08,24,203,Yes
+61,Yoga Mat,Fitness Equipment,65,2024-09,26,109,No
+61,Yoga Mat,Fitness Equipment,63,2024-10,27,154,No
+61,Yoga Mat,Fitness Equipment,72,2024-11,26,106,No
+61,Yoga Mat,Fitness Equipment,112,2024-12,24,185,Yes
+61,Yoga Mat,Fitness Equipment,89,2025-01,23,166,No
+61,Yoga Mat,Fitness Equipment,96,2025-02,28,154,No
+61,Yoga Mat,Fitness Equipment,86,2025-03,24,148,No
+61,Yoga Mat,Fitness Equipment,78,2025-04,27,141,No
+61,Yoga Mat,Fitness Equipment,87,2025-05,23,126,No
+61,Yoga Mat,Fitness Equipment,80,2025-06,23,135,Yes
+61,Yoga Mat,Fitness Equipment,60,2025-07,27,135,No
+61,Yoga Mat,Fitness Equipment,69,2025-08,26,120,No
+61,Yoga Mat,Fitness Equipment,87,2025-09,24,158,No
+61,Yoga Mat,Fitness Equipment,83,2025-10,24,207,No
+62,Dumbbells 5kg,Fitness Equipment,89,2024-01,44,141,No
+62,Dumbbells 5kg,Fitness Equipment,64,2024-02,40,108,No
+62,Dumbbells 5kg,Fitness Equipment,50,2024-03,42,119,No
+62,Dumbbells 5kg,Fitness Equipment,61,2024-04,49,81,No
+62,Dumbbells 5kg,Fitness Equipment,45,2024-05,41,95,No
+62,Dumbbells 5kg,Fitness Equipment,49,2024-06,50,62,No
+62,Dumbbells 5kg,Fitness Equipment,46,2024-07,45,75,No
+62,Dumbbells 5kg,Fitness Equipment,56,2024-08,40,140,Yes
+62,Dumbbells 5kg,Fitness Equipment,48,2024-09,42,66,No
+62,Dumbbells 5kg,Fitness Equipment,55,2024-10,40,122,No
+62,Dumbbells 5kg,Fitness Equipment,51,2024-11,43,104,No
+62,Dumbbells 5kg,Fitness Equipment,72,2024-12,45,166,No
+62,Dumbbells 5kg,Fitness Equipment,90,2025-01,40,157,No
+62,Dumbbells 5kg,Fitness Equipment,116,2025-02,43,168,Yes
+62,Dumbbells 5kg,Fitness Equipment,76,2025-03,45,175,No
+62,Dumbbells 5kg,Fitness Equipment,64,2025-04,41,101,No
+62,Dumbbells 5kg,Fitness Equipment,54,2025-05,40,77,No
+62,Dumbbells 5kg,Fitness Equipment,51,2025-06,48,115,No
+62,Dumbbells 5kg,Fitness Equipment,53,2025-07,37,63,Yes
+62,Dumbbells 5kg,Fitness Equipment,55,2025-08,42,83,No
+62,Dumbbells 5kg,Fitness Equipment,58,2025-09,44,135,No
+62,Dumbbells 5kg,Fitness Equipment,61,2025-10,49,95,No
+63,Resistance Bands,Fitness Equipment,142,2024-01,14,168,No
+63,Resistance Bands,Fitness Equipment,106,2024-02,14,164,No
+63,Resistance Bands,Fitness Equipment,107,2024-03,14,136,No
+63,Resistance Bands,Fitness Equipment,133,2024-04,11,182,Yes
+63,Resistance Bands,Fitness Equipment,86,2024-05,16,104,No
+63,Resistance Bands,Fitness Equipment,73,2024-06,17,168,No
+63,Resistance Bands,Fitness Equipment,92,2024-07,13,200,Yes
+63,Resistance Bands,Fitness Equipment,94,2024-08,17,211,No
+63,Resistance Bands,Fitness Equipment,81,2024-09,16,121,No
+63,Resistance Bands,Fitness Equipment,114,2024-10,13,151,Yes
+63,Resistance Bands,Fitness Equipment,110,2024-11,12,244,Yes
+63,Resistance Bands,Fitness Equipment,107,2024-12,16,141,No
+63,Resistance Bands,Fitness Equipment,111,2025-01,15,181,No
+63,Resistance Bands,Fitness Equipment,101,2025-02,15,150,No
+63,Resistance Bands,Fitness Equipment,120,2025-03,17,191,No
+63,Resistance Bands,Fitness Equipment,127,2025-04,12,165,Yes
+63,Resistance Bands,Fitness Equipment,77,2025-05,16,190,No
+63,Resistance Bands,Fitness Equipment,94,2025-06,15,148,No
+63,Resistance Bands,Fitness Equipment,72,2025-07,15,94,No
+63,Resistance Bands,Fitness Equipment,99,2025-08,17,232,No
+63,Resistance Bands,Fitness Equipment,118,2025-09,13,182,Yes
+63,Resistance Bands,Fitness Equipment,92,2025-10,15,120,No
+64,Jump Rope,Fitness Equipment,105,2024-01,10,172,No
+64,Jump Rope,Fitness Equipment,79,2024-02,9,113,No
+64,Jump Rope,Fitness Equipment,98,2024-03,9,158,Yes
+64,Jump Rope,Fitness Equipment,61,2024-04,11,107,No
+64,Jump Rope,Fitness Equipment,58,2024-05,11,73,No
+64,Jump Rope,Fitness Equipment,71,2024-06,9,147,Yes
+64,Jump Rope,Fitness Equipment,66,2024-07,8,108,Yes
+64,Jump Rope,Fitness Equipment,63,2024-08,8,150,Yes
+64,Jump Rope,Fitness Equipment,70,2024-09,9,89,No
+64,Jump Rope,Fitness Equipment,81,2024-10,10,107,No
+64,Jump Rope,Fitness Equipment,57,2024-11,11,122,No
+64,Jump Rope,Fitness Equipment,89,2024-12,10,167,No
+64,Jump Rope,Fitness Equipment,148,2025-01,8,231,Yes
+64,Jump Rope,Fitness Equipment,102,2025-02,10,161,No
+64,Jump Rope,Fitness Equipment,86,2025-03,11,167,No
+64,Jump Rope,Fitness Equipment,98,2025-04,8,139,Yes
+64,Jump Rope,Fitness Equipment,80,2025-05,11,135,No
+64,Jump Rope,Fitness Equipment,77,2025-06,10,133,No
+64,Jump Rope,Fitness Equipment,59,2025-07,10,140,No
+64,Jump Rope,Fitness Equipment,81,2025-08,10,138,Yes
+64,Jump Rope,Fitness Equipment,71,2025-09,11,157,No
+64,Jump Rope,Fitness Equipment,78,2025-10,11,167,No
+65,Foam Roller,Fitness Equipment,75,2024-01,27,125,Yes
+65,Foam Roller,Fitness Equipment,61,2024-02,30,131,No
+65,Foam Roller,Fitness Equipment,55,2024-03,28,75,No
+65,Foam Roller,Fitness Equipment,60,2024-04,25,129,Yes
+65,Foam Roller,Fitness Equipment,41,2024-05,29,101,No
+65,Foam Roller,Fitness Equipment,51,2024-06,30,87,No
+65,Foam Roller,Fitness Equipment,57,2024-07,28,83,Yes
+65,Foam Roller,Fitness Equipment,38,2024-08,29,53,No
+65,Foam Roller,Fitness Equipment,41,2024-09,26,101,No
+65,Foam Roller,Fitness Equipment,61,2024-10,28,80,Yes
+65,Foam Roller,Fitness Equipment,47,2024-11,31,100,No
+65,Foam Roller,Fitness Equipment,70,2024-12,29,141,Yes
+65,Foam Roller,Fitness Equipment,81,2025-01,26,103,No
+65,Foam Roller,Fitness Equipment,73,2025-02,28,141,No
+65,Foam Roller,Fitness Equipment,55,2025-03,28,126,No
+65,Foam Roller,Fitness Equipment,58,2025-04,28,71,No
+65,Foam Roller,Fitness Equipment,55,2025-05,31,74,No
+65,Foam Roller,Fitness Equipment,41,2025-06,29,86,No
+65,Foam Roller,Fitness Equipment,46,2025-07,29,63,No
+65,Foam Roller,Fitness Equipment,39,2025-08,27,60,No
+65,Foam Roller,Fitness Equipment,59,2025-09,29,120,No
+65,Foam Roller,Fitness Equipment,76,2025-10,29,140,Yes
+66,Kettlebell 8kg,Fitness Equipment,36,2024-01,52,76,No
+66,Kettlebell 8kg,Fitness Equipment,38,2024-02,50,70,No
+66,Kettlebell 8kg,Fitness Equipment,36,2024-03,56,48,No
+66,Kettlebell 8kg,Fitness Equipment,33,2024-04,53,81,No
+66,Kettlebell 8kg,Fitness Equipment,35,2024-05,58,76,No
+66,Kettlebell 8kg,Fitness Equipment,25,2024-06,56,51,No
+66,Kettlebell 8kg,Fitness Equipment,36,2024-07,50,56,Yes
+66,Kettlebell 8kg,Fitness Equipment,33,2024-08,47,40,Yes
+66,Kettlebell 8kg,Fitness Equipment,34,2024-09,54,58,No
+66,Kettlebell 8kg,Fitness Equipment,33,2024-10,52,52,No
+66,Kettlebell 8kg,Fitness Equipment,38,2024-11,54,81,Yes
+66,Kettlebell 8kg,Fitness Equipment,36,2024-12,49,57,No
+66,Kettlebell 8kg,Fitness Equipment,38,2025-01,61,71,No
+66,Kettlebell 8kg,Fitness Equipment,43,2025-02,58,52,No
+66,Kettlebell 8kg,Fitness Equipment,37,2025-03,61,73,No
+66,Kettlebell 8kg,Fitness Equipment,33,2025-04,52,56,No
+66,Kettlebell 8kg,Fitness Equipment,34,2025-05,46,47,Yes
+66,Kettlebell 8kg,Fitness Equipment,33,2025-06,55,39,No
+66,Kettlebell 8kg,Fitness Equipment,25,2025-07,56,29,No
+66,Kettlebell 8kg,Fitness Equipment,30,2025-08,50,51,Yes
+66,Kettlebell 8kg,Fitness Equipment,39,2025-09,45,67,Yes
+66,Kettlebell 8kg,Fitness Equipment,41,2025-10,48,51,Yes
+67,Pull-up Bar,Fitness Equipment,79,2024-01,32,194,Yes
+67,Pull-up Bar,Fitness Equipment,53,2024-02,42,110,No
+67,Pull-up Bar,Fitness Equipment,45,2024-03,37,78,No
+67,Pull-up Bar,Fitness Equipment,43,2024-04,39,64,No
+67,Pull-up Bar,Fitness Equipment,44,2024-05,37,52,No
+67,Pull-up Bar,Fitness Equipment,47,2024-06,39,68,Yes
+67,Pull-up Bar,Fitness Equipment,38,2024-07,38,72,No
+67,Pull-up Bar,Fitness Equipment,54,2024-08,29,88,Yes
+67,Pull-up Bar,Fitness Equipment,34,2024-09,40,70,No
+67,Pull-up Bar,Fitness Equipment,42,2024-10,43,54,No
+67,Pull-up Bar,Fitness Equipment,40,2024-11,40,67,No
+67,Pull-up Bar,Fitness Equipment,48,2024-12,43,113,No
+67,Pull-up Bar,Fitness Equipment,67,2025-01,31,159,Yes
+67,Pull-up Bar,Fitness Equipment,57,2025-02,41,87,No
+67,Pull-up Bar,Fitness Equipment,50,2025-03,36,88,No
+67,Pull-up Bar,Fitness Equipment,44,2025-04,36,51,No
+67,Pull-up Bar,Fitness Equipment,40,2025-05,37,52,No
+67,Pull-up Bar,Fitness Equipment,34,2025-06,44,44,No
+67,Pull-up Bar,Fitness Equipment,40,2025-07,36,68,No
+67,Pull-up Bar,Fitness Equipment,32,2025-08,40,37,No
+67,Pull-up Bar,Fitness Equipment,48,2025-09,38,112,No
+67,Pull-up Bar,Fitness Equipment,44,2025-10,35,105,No
+68,Ab Roller,Fitness Equipment,92,2024-01,18,118,No
+68,Ab Roller,Fitness Equipment,83,2024-02,21,201,No
+68,Ab Roller,Fitness Equipment,62,2024-03,20,150,No
+68,Ab Roller,Fitness Equipment,79,2024-04,17,190,Yes
+68,Ab Roller,Fitness Equipment,63,2024-05,18,134,No
+68,Ab Roller,Fitness Equipment,52,2024-06,17,78,No
+68,Ab Roller,Fitness Equipment,60,2024-07,18,120,No
+68,Ab Roller,Fitness Equipment,80,2024-08,18,137,Yes
+68,Ab Roller,Fitness Equipment,75,2024-09,17,117,Yes
+68,Ab Roller,Fitness Equipment,59,2024-10,20,115,No
+68,Ab Roller,Fitness Equipment,59,2024-11,17,90,Yes
+68,Ab Roller,Fitness Equipment,60,2024-12,19,96,No
+68,Ab Roller,Fitness Equipment,73,2025-01,19,140,No
+68,Ab Roller,Fitness Equipment,71,2025-02,21,138,No
+68,Ab Roller,Fitness Equipment,67,2025-03,20,139,No
+68,Ab Roller,Fitness Equipment,84,2025-04,16,170,Yes
+68,Ab Roller,Fitness Equipment,57,2025-05,17,141,No
+68,Ab Roller,Fitness Equipment,77,2025-06,18,147,Yes
+68,Ab Roller,Fitness Equipment,61,2025-07,20,106,No
+68,Ab Roller,Fitness Equipment,78,2025-08,17,95,Yes
+68,Ab Roller,Fitness Equipment,64,2025-09,21,77,No
+68,Ab Roller,Fitness Equipment,63,2025-10,19,147,No
+69,Exercise Ball,Fitness Equipment,60,2024-01,34,148,Yes
+69,Exercise Ball,Fitness Equipment,51,2024-02,35,90,No
+69,Exercise Ball,Fitness Equipment,44,2024-03,38,60,No
+69,Exercise Ball,Fitness Equipment,40,2024-04,32,88,No
+69,Exercise Ball,Fitness Equipment,37,2024-05,35,49,No
+69,Exercise Ball,Fitness Equipment,45,2024-06,34,71,No
+69,Exercise Ball,Fitness Equipment,59,2024-07,29,103,Yes
+69,Exercise Ball,Fitness Equipment,46,2024-08,37,54,No
+69,Exercise Ball,Fitness Equipment,48,2024-09,32,72,No
+69,Exercise Ball,Fitness Equipment,58,2024-10,26,75,Yes
+69,Exercise Ball,Fitness Equipment,42,2024-11,31,92,Yes
+69,Exercise Ball,Fitness Equipment,54,2024-12,31,127,No
+69,Exercise Ball,Fitness Equipment,64,2025-01,34,113,No
+69,Exercise Ball,Fitness Equipment,67,2025-02,34,158,No
+69,Exercise Ball,Fitness Equipment,52,2025-03,34,125,No
+69,Exercise Ball,Fitness Equipment,46,2025-04,39,80,No
+69,Exercise Ball,Fitness Equipment,51,2025-05,33,66,No
+69,Exercise Ball,Fitness Equipment,38,2025-06,36,57,No
+69,Exercise Ball,Fitness Equipment,51,2025-07,32,62,Yes
+69,Exercise Ball,Fitness Equipment,41,2025-08,32,74,No
+69,Exercise Ball,Fitness Equipment,44,2025-09,33,54,No
+69,Exercise Ball,Fitness Equipment,55,2025-10,33,133,No
+70,Agility Ladder,Fitness Equipment,50,2024-01,27,119,No
+70,Agility Ladder,Fitness Equipment,51,2024-02,25,124,No
+70,Agility Ladder,Fitness Equipment,34,2024-03,25,83,No
+70,Agility Ladder,Fitness Equipment,45,2024-04,21,93,Yes
+70,Agility Ladder,Fitness Equipment,40,2024-05,30,60,No
+70,Agility Ladder,Fitness Equipment,33,2024-06,28,55,No
+70,Agility Ladder,Fitness Equipment,36,2024-07,26,83,No
+70,Agility Ladder,Fitness Equipment,34,2024-08,28,48,No
+70,Agility Ladder,Fitness Equipment,39,2024-09,28,71,No
+70,Agility Ladder,Fitness Equipment,38,2024-10,31,62,No
+70,Agility Ladder,Fitness Equipment,29,2024-11,30,48,No
+70,Agility Ladder,Fitness Equipment,40,2024-12,27,88,No
+70,Agility Ladder,Fitness Equipment,57,2025-01,28,109,No
+70,Agility Ladder,Fitness Equipment,54,2025-02,27,77,No
+70,Agility Ladder,Fitness Equipment,41,2025-03,26,60,No
+70,Agility Ladder,Fitness Equipment,43,2025-04,26,106,Yes
+70,Agility Ladder,Fitness Equipment,41,2025-05,28,53,No
+70,Agility Ladder,Fitness Equipment,39,2025-06,28,75,No
+70,Agility Ladder,Fitness Equipment,31,2025-07,29,38,No
+70,Agility Ladder,Fitness Equipment,33,2025-08,28,76,No
+70,Agility Ladder,Fitness Equipment,42,2025-09,29,67,Yes
+70,Agility Ladder,Fitness Equipment,45,2025-10,31,77,No
+71,Ankle Weights,Fitness Equipment,73,2024-01,21,151,No
+71,Ankle Weights,Fitness Equipment,73,2024-02,21,86,No
+71,Ankle Weights,Fitness Equipment,55,2024-03,20,88,No
+71,Ankle Weights,Fitness Equipment,57,2024-04,19,87,Yes
+71,Ankle Weights,Fitness Equipment,48,2024-05,25,83,No
+71,Ankle Weights,Fitness Equipment,56,2024-06,22,81,No
+71,Ankle Weights,Fitness Equipment,49,2024-07,23,96,No
+71,Ankle Weights,Fitness Equipment,51,2024-08,20,61,No
+71,Ankle Weights,Fitness Equipment,58,2024-09,23,81,No
+71,Ankle Weights,Fitness Equipment,45,2024-10,24,103,No
+71,Ankle Weights,Fitness Equipment,44,2024-11,22,57,No
+71,Ankle Weights,Fitness Equipment,51,2024-12,24,70,No
+71,Ankle Weights,Fitness Equipment,82,2025-01,20,123,Yes
+71,Ankle Weights,Fitness Equipment,93,2025-02,18,131,Yes
+71,Ankle Weights,Fitness Equipment,88,2025-03,20,195,Yes
+71,Ankle Weights,Fitness Equipment,47,2025-04,21,73,No
+71,Ankle Weights,Fitness Equipment,73,2025-05,20,167,Yes
+71,Ankle Weights,Fitness Equipment,54,2025-06,21,83,No
+71,Ankle Weights,Fitness Equipment,54,2025-07,19,84,Yes
+71,Ankle Weights,Fitness Equipment,56,2025-08,23,85,No
+71,Ankle Weights,Fitness Equipment,52,2025-09,24,90,No
+71,Ankle Weights,Fitness Equipment,61,2025-10,23,151,No
+72,Gym Gloves,Fitness Equipment,124,2024-01,17,164,Yes
+72,Gym Gloves,Fitness Equipment,86,2024-02,19,128,No
+72,Gym Gloves,Fitness Equipment,67,2024-03,18,128,No
+72,Gym Gloves,Fitness Equipment,67,2024-04,20,133,No
+72,Gym Gloves,Fitness Equipment,52,2024-05,18,74,No
+72,Gym Gloves,Fitness Equipment,55,2024-06,18,74,No
+72,Gym Gloves,Fitness Equipment,52,2024-07,18,76,No
+72,Gym Gloves,Fitness Equipment,85,2024-08,15,178,Yes
+72,Gym Gloves,Fitness Equipment,73,2024-09,16,163,No
+72,Gym Gloves,Fitness Equipment,58,2024-10,19,116,No
+72,Gym Gloves,Fitness Equipment,62,2024-11,19,124,No
+72,Gym Gloves,Fitness Equipment,75,2024-12,18,86,No
+72,Gym Gloves,Fitness Equipment,81,2025-01,19,138,No
+72,Gym Gloves,Fitness Equipment,90,2025-02,17,116,No
+72,Gym Gloves,Fitness Equipment,83,2025-03,19,110,No
+72,Gym Gloves,Fitness Equipment,60,2025-04,16,140,No
+72,Gym Gloves,Fitness Equipment,89,2025-05,15,206,Yes
+72,Gym Gloves,Fitness Equipment,65,2025-06,19,78,No
+72,Gym Gloves,Fitness Equipment,50,2025-07,16,73,No
+72,Gym Gloves,Fitness Equipment,58,2025-08,16,95,No
+72,Gym Gloves,Fitness Equipment,105,2025-09,17,132,Yes
+72,Gym Gloves,Fitness Equipment,89,2025-10,15,222,Yes
+73,Skipping Counter,Fitness Equipment,61,2024-01,12,127,Yes
+73,Skipping Counter,Fitness Equipment,89,2024-02,14,106,Yes
+73,Skipping Counter,Fitness Equipment,51,2024-03,15,102,No
+73,Skipping Counter,Fitness Equipment,47,2024-04,13,116,No
+73,Skipping Counter,Fitness Equipment,55,2024-05,11,124,Yes
+73,Skipping Counter,Fitness Equipment,40,2024-06,15,47,No
+73,Skipping Counter,Fitness Equipment,38,2024-07,14,91,No
+73,Skipping Counter,Fitness Equipment,38,2024-08,14,70,No
+73,Skipping Counter,Fitness Equipment,53,2024-09,13,85,No
+73,Skipping Counter,Fitness Equipment,43,2024-10,14,88,No
+73,Skipping Counter,Fitness Equipment,44,2024-11,15,65,No
+73,Skipping Counter,Fitness Equipment,52,2024-12,12,101,Yes
+73,Skipping Counter,Fitness Equipment,74,2025-01,15,128,No
+73,Skipping Counter,Fitness Equipment,51,2025-02,14,104,No
+73,Skipping Counter,Fitness Equipment,46,2025-03,15,78,No
+73,Skipping Counter,Fitness Equipment,65,2025-04,13,89,Yes
+73,Skipping Counter,Fitness Equipment,51,2025-05,13,115,No
+73,Skipping Counter,Fitness Equipment,56,2025-06,12,88,Yes
+73,Skipping Counter,Fitness Equipment,34,2025-07,14,73,No
+73,Skipping Counter,Fitness Equipment,38,2025-08,14,52,No
+73,Skipping Counter,Fitness Equipment,40,2025-09,13,77,No
+73,Skipping Counter,Fitness Equipment,40,2025-10,15,47,No
+74,Push-up Handles,Fitness Equipment,86,2024-01,17,134,No
+74,Push-up Handles,Fitness Equipment,74,2024-02,16,110,No
+74,Push-up Handles,Fitness Equipment,73,2024-03,16,156,Yes
+74,Push-up Handles,Fitness Equipment,64,2024-04,14,82,Yes
+74,Push-up Handles,Fitness Equipment,60,2024-05,18,147,No
+74,Push-up Handles,Fitness Equipment,45,2024-06,18,56,No
+74,Push-up Handles,Fitness Equipment,50,2024-07,18,98,No
+74,Push-up Handles,Fitness Equipment,55,2024-08,18,125,No
+74,Push-up Handles,Fitness Equipment,62,2024-09,15,142,No
+74,Push-up Handles,Fitness Equipment,60,2024-10,16,92,No
+74,Push-up Handles,Fitness Equipment,43,2024-11,19,82,No
+74,Push-up Handles,Fitness Equipment,69,2024-12,16,93,No
+74,Push-up Handles,Fitness Equipment,81,2025-01,16,193,No
+74,Push-up Handles,Fitness Equipment,66,2025-02,16,143,No
+74,Push-up Handles,Fitness Equipment,74,2025-03,17,97,No
+74,Push-up Handles,Fitness Equipment,53,2025-04,18,70,No
+74,Push-up Handles,Fitness Equipment,58,2025-05,18,125,No
+74,Push-up Handles,Fitness Equipment,77,2025-06,15,116,Yes
+74,Push-up Handles,Fitness Equipment,57,2025-07,15,136,Yes
+74,Push-up Handles,Fitness Equipment,70,2025-08,16,166,Yes
+74,Push-up Handles,Fitness Equipment,71,2025-09,16,123,No
+74,Push-up Handles,Fitness Equipment,65,2025-10,19,99,No
+75,Massage Gun,Fitness Equipment,31,2024-01,71,39,Yes
+75,Massage Gun,Fitness Equipment,31,2024-02,87,40,No
+75,Massage Gun,Fitness Equipment,25,2024-03,81,34,No
+75,Massage Gun,Fitness Equipment,19,2024-04,80,45,No
+75,Massage Gun,Fitness Equipment,20,2024-05,96,40,No
+75,Massage Gun,Fitness Equipment,21,2024-06,90,43,No
+75,Massage Gun,Fitness Equipment,17,2024-07,92,20,No
+75,Massage Gun,Fitness Equipment,28,2024-08,87,70,Yes
+75,Massage Gun,Fitness Equipment,24,2024-09,82,49,No
+75,Massage Gun,Fitness Equipment,26,2024-10,99,54,No
+75,Massage Gun,Fitness Equipment,27,2024-11,80,64,Yes
+75,Massage Gun,Fitness Equipment,26,2024-12,86,44,No
+75,Massage Gun,Fitness Equipment,30,2025-01,88,65,No
+75,Massage Gun,Fitness Equipment,34,2025-02,98,46,No
+75,Massage Gun,Fitness Equipment,29,2025-03,80,43,Yes
+75,Massage Gun,Fitness Equipment,24,2025-04,98,51,No
+75,Massage Gun,Fitness Equipment,24,2025-05,84,27,No
+75,Massage Gun,Fitness Equipment,22,2025-06,86,29,No
+75,Massage Gun,Fitness Equipment,26,2025-07,75,50,Yes
+75,Massage Gun,Fitness Equipment,18,2025-08,81,43,No
+75,Massage Gun,Fitness Equipment,26,2025-09,91,38,Yes
+75,Massage Gun,Fitness Equipment,28,2025-10,92,67,No
+76,Cotton T-Shirt,Clothing & Accessories,177,2024-01,15,228,No
+76,Cotton T-Shirt,Clothing & Accessories,187,2024-02,14,232,Yes
+76,Cotton T-Shirt,Clothing & Accessories,198,2024-03,14,323,No
+76,Cotton T-Shirt,Clothing & Accessories,184,2024-04,14,455,No
+76,Cotton T-Shirt,Clothing & Accessories,174,2024-05,15,232,No
+76,Cotton T-Shirt,Clothing & Accessories,183,2024-06,17,273,No
+76,Cotton T-Shirt,Clothing & Accessories,178,2024-07,11,427,Yes
+76,Cotton T-Shirt,Clothing & Accessories,216,2024-08,14,459,Yes
+76,Cotton T-Shirt,Clothing & Accessories,158,2024-09,14,315,No
+76,Cotton T-Shirt,Clothing & Accessories,175,2024-10,13,324,No
+76,Cotton T-Shirt,Clothing & Accessories,216,2024-11,17,484,No
+76,Cotton T-Shirt,Clothing & Accessories,363,2024-12,14,608,Yes
+76,Cotton T-Shirt,Clothing & Accessories,178,2025-01,15,300,No
+76,Cotton T-Shirt,Clothing & Accessories,206,2025-02,11,295,Yes
+76,Cotton T-Shirt,Clothing & Accessories,204,2025-03,14,316,No
+76,Cotton T-Shirt,Clothing & Accessories,181,2025-04,15,442,No
+76,Cotton T-Shirt,Clothing & Accessories,215,2025-05,16,359,No
+76,Cotton T-Shirt,Clothing & Accessories,151,2025-06,16,168,No
+76,Cotton T-Shirt,Clothing & Accessories,162,2025-07,13,281,No
+76,Cotton T-Shirt,Clothing & Accessories,137,2025-08,15,232,No
+76,Cotton T-Shirt,Clothing & Accessories,172,2025-09,16,366,No
+76,Cotton T-Shirt,Clothing & Accessories,216,2025-10,14,416,No
+77,Denim Jeans,Clothing & Accessories,86,2024-01,42,170,No
+77,Denim Jeans,Clothing & Accessories,83,2024-02,49,121,No
+77,Denim Jeans,Clothing & Accessories,112,2024-03,49,193,No
+77,Denim Jeans,Clothing & Accessories,103,2024-04,45,204,No
+77,Denim Jeans,Clothing & Accessories,126,2024-05,43,223,No
+77,Denim Jeans,Clothing & Accessories,137,2024-06,43,237,Yes
+77,Denim Jeans,Clothing & Accessories,91,2024-07,47,163,No
+77,Denim Jeans,Clothing & Accessories,129,2024-08,38,202,Yes
+77,Denim Jeans,Clothing & Accessories,100,2024-09,50,198,No
+77,Denim Jeans,Clothing & Accessories,95,2024-10,45,154,No
+77,Denim Jeans,Clothing & Accessories,135,2024-11,41,233,No
+77,Denim Jeans,Clothing & Accessories,135,2024-12,48,180,No
+77,Denim Jeans,Clothing & Accessories,116,2025-01,44,243,No
+77,Denim Jeans,Clothing & Accessories,134,2025-02,38,272,Yes
+77,Denim Jeans,Clothing & Accessories,115,2025-03,43,144,No
+77,Denim Jeans,Clothing & Accessories,108,2025-04,50,217,No
+77,Denim Jeans,Clothing & Accessories,122,2025-05,42,267,No
+77,Denim Jeans,Clothing & Accessories,107,2025-06,47,251,No
+77,Denim Jeans,Clothing & Accessories,88,2025-07,40,127,No
+77,Denim Jeans,Clothing & Accessories,95,2025-08,50,202,No
+77,Denim Jeans,Clothing & Accessories,127,2025-09,36,213,Yes
+77,Denim Jeans,Clothing & Accessories,96,2025-10,42,224,No
+78,Sports Socks (pk),Clothing & Accessories,118,2024-01,13,186,No
+78,Sports Socks (pk),Clothing & Accessories,114,2024-02,12,151,Yes
+78,Sports Socks (pk),Clothing & Accessories,195,2024-03,10,299,Yes
+78,Sports Socks (pk),Clothing & Accessories,167,2024-04,12,373,No
+78,Sports Socks (pk),Clothing & Accessories,163,2024-05,12,272,No
+78,Sports Socks (pk),Clothing & Accessories,127,2024-06,13,299,No
+78,Sports Socks (pk),Clothing & Accessories,99,2024-07,13,239,No
+78,Sports Socks (pk),Clothing & Accessories,136,2024-08,13,188,No
+78,Sports Socks (pk),Clothing & Accessories,146,2024-09,13,220,No
+78,Sports Socks (pk),Clothing & Accessories,120,2024-10,13,157,No
+78,Sports Socks (pk),Clothing & Accessories,181,2024-11,11,442,Yes
+78,Sports Socks (pk),Clothing & Accessories,172,2024-12,11,193,No
+78,Sports Socks (pk),Clothing & Accessories,153,2025-01,12,311,No
+78,Sports Socks (pk),Clothing & Accessories,160,2025-02,9,288,Yes
+78,Sports Socks (pk),Clothing & Accessories,157,2025-03,11,283,No
+78,Sports Socks (pk),Clothing & Accessories,160,2025-04,13,209,No
+78,Sports Socks (pk),Clothing & Accessories,131,2025-05,12,304,No
+78,Sports Socks (pk),Clothing & Accessories,119,2025-06,12,291,No
+78,Sports Socks (pk),Clothing & Accessories,143,2025-07,10,318,Yes
+78,Sports Socks (pk),Clothing & Accessories,152,2025-08,13,274,No
+78,Sports Socks (pk),Clothing & Accessories,150,2025-09,12,193,No
+78,Sports Socks (pk),Clothing & Accessories,154,2025-10,12,189,No
+79,Casual Hoodie,Clothing & Accessories,85,2024-01,34,195,No
+79,Casual Hoodie,Clothing & Accessories,58,2024-02,32,85,No
+79,Casual Hoodie,Clothing & Accessories,72,2024-03,38,152,No
+79,Casual Hoodie,Clothing & Accessories,95,2024-04,32,152,No
+79,Casual Hoodie,Clothing & Accessories,76,2024-05,37,152,No
+79,Casual Hoodie,Clothing & Accessories,80,2024-06,34,185,Yes
+79,Casual Hoodie,Clothing & Accessories,60,2024-07,36,102,No
+79,Casual Hoodie,Clothing & Accessories,79,2024-08,32,171,No
+79,Casual Hoodie,Clothing & Accessories,78,2024-09,32,175,No
+79,Casual Hoodie,Clothing & Accessories,87,2024-10,39,211,No
+79,Casual Hoodie,Clothing & Accessories,98,2024-11,35,224,No
+79,Casual Hoodie,Clothing & Accessories,117,2024-12,35,209,No
+79,Casual Hoodie,Clothing & Accessories,89,2025-01,38,148,No
+79,Casual Hoodie,Clothing & Accessories,80,2025-02,31,177,Yes
+79,Casual Hoodie,Clothing & Accessories,83,2025-03,35,104,No
+79,Casual Hoodie,Clothing & Accessories,112,2025-04,33,171,No
+79,Casual Hoodie,Clothing & Accessories,88,2025-05,32,135,No
+79,Casual Hoodie,Clothing & Accessories,96,2025-06,30,154,Yes
+79,Casual Hoodie,Clothing & Accessories,86,2025-07,35,140,No
+79,Casual Hoodie,Clothing & Accessories,104,2025-08,29,144,Yes
+79,Casual Hoodie,Clothing & Accessories,68,2025-09,37,115,No
+79,Casual Hoodie,Clothing & Accessories,110,2025-10,30,235,Yes
+80,Baseball Cap,Clothing & Accessories,145,2024-01,17,231,Yes
+80,Baseball Cap,Clothing & Accessories,115,2024-02,16,155,Yes
+80,Baseball Cap,Clothing & Accessories,180,2024-03,14,444,Yes
+80,Baseball Cap,Clothing & Accessories,154,2024-04,17,287,No
+80,Baseball Cap,Clothing & Accessories,132,2024-05,17,267,No
+80,Baseball Cap,Clothing & Accessories,103,2024-06,20,210,No
+80,Baseball Cap,Clothing & Accessories,88,2024-07,16,97,No
+80,Baseball Cap,Clothing & Accessories,120,2024-08,20,264,No
+80,Baseball Cap,Clothing & Accessories,106,2024-09,18,139,No
+80,Baseball Cap,Clothing & Accessories,157,2024-10,16,190,Yes
+80,Baseball Cap,Clothing & Accessories,200,2024-11,14,398,Yes
+80,Baseball Cap,Clothing & Accessories,202,2024-12,15,470,Yes
+80,Baseball Cap,Clothing & Accessories,103,2025-01,19,187,No
+80,Baseball Cap,Clothing & Accessories,110,2025-02,18,267,No
+80,Baseball Cap,Clothing & Accessories,131,2025-03,18,153,No
+80,Baseball Cap,Clothing & Accessories,126,2025-04,16,144,No
+80,Baseball Cap,Clothing & Accessories,196,2025-05,16,258,Yes
+80,Baseball Cap,Clothing & Accessories,109,2025-06,17,177,No
+80,Baseball Cap,Clothing & Accessories,154,2025-07,16,181,Yes
+80,Baseball Cap,Clothing & Accessories,114,2025-08,14,259,Yes
+80,Baseball Cap,Clothing & Accessories,122,2025-09,18,230,No
+80,Baseball Cap,Clothing & Accessories,119,2025-10,17,184,No
+81,Canvas Sneakers,Clothing & Accessories,60,2024-01,50,76,No
+81,Canvas Sneakers,Clothing & Accessories,51,2024-02,55,113,No
+81,Canvas Sneakers,Clothing & Accessories,70,2024-03,52,90,No
+81,Canvas Sneakers,Clothing & Accessories,107,2024-04,46,258,Yes
+81,Canvas Sneakers,Clothing & Accessories,66,2024-05,51,95,No
+81,Canvas Sneakers,Clothing & Accessories,62,2024-06,53,74,No
+81,Canvas Sneakers,Clothing & Accessories,87,2024-07,45,107,Yes
+81,Canvas Sneakers,Clothing & Accessories,61,2024-08,54,96,No
+81,Canvas Sneakers,Clothing & Accessories,59,2024-09,48,106,No
+81,Canvas Sneakers,Clothing & Accessories,75,2024-10,45,119,No
+81,Canvas Sneakers,Clothing & Accessories,118,2024-11,44,191,Yes
+81,Canvas Sneakers,Clothing & Accessories,118,2024-12,45,247,No
+81,Canvas Sneakers,Clothing & Accessories,68,2025-01,45,85,No
+81,Canvas Sneakers,Clothing & Accessories,93,2025-02,42,153,Yes
+81,Canvas Sneakers,Clothing & Accessories,91,2025-03,50,171,No
+81,Canvas Sneakers,Clothing & Accessories,83,2025-04,45,189,No
+81,Canvas Sneakers,Clothing & Accessories,85,2025-05,51,197,No
+81,Canvas Sneakers,Clothing & Accessories,102,2025-06,45,218,Yes
+81,Canvas Sneakers,Clothing & Accessories,69,2025-07,52,92,No
+81,Canvas Sneakers,Clothing & Accessories,94,2025-08,43,126,Yes
+81,Canvas Sneakers,Clothing & Accessories,61,2025-09,47,101,No
+81,Canvas Sneakers,Clothing & Accessories,86,2025-10,50,174,No
+82,Leather Belt,Clothing & Accessories,72,2024-01,24,91,No
+82,Leather Belt,Clothing & Accessories,63,2024-02,24,155,No
+82,Leather Belt,Clothing & Accessories,89,2024-03,24,220,No
+82,Leather Belt,Clothing & Accessories,91,2024-04,20,181,No
+82,Leather Belt,Clothing & Accessories,104,2024-05,21,124,No
+82,Leather Belt,Clothing & Accessories,85,2024-06,22,171,No
+82,Leather Belt,Clothing & Accessories,71,2024-07,21,162,No
+82,Leather Belt,Clothing & Accessories,103,2024-08,21,216,Yes
+82,Leather Belt,Clothing & Accessories,85,2024-09,20,197,No
+82,Leather Belt,Clothing & Accessories,101,2024-10,21,166,Yes
+82,Leather Belt,Clothing & Accessories,102,2024-11,24,236,No
+82,Leather Belt,Clothing & Accessories,120,2024-12,24,146,No
+82,Leather Belt,Clothing & Accessories,79,2025-01,23,173,No
+82,Leather Belt,Clothing & Accessories,93,2025-02,20,160,Yes
+82,Leather Belt,Clothing & Accessories,90,2025-03,21,165,No
+82,Leather Belt,Clothing & Accessories,98,2025-04,24,180,No
+82,Leather Belt,Clothing & Accessories,87,2025-05,23,130,No
+82,Leather Belt,Clothing & Accessories,94,2025-06,24,179,No
+82,Leather Belt,Clothing & Accessories,65,2025-07,23,128,No
+82,Leather Belt,Clothing & Accessories,85,2025-08,22,136,No
+82,Leather Belt,Clothing & Accessories,100,2025-09,19,175,Yes
+82,Leather Belt,Clothing & Accessories,81,2025-10,20,170,No
+83,Sunglasses,Clothing & Accessories,88,2024-01,29,127,No
+83,Sunglasses,Clothing & Accessories,104,2024-02,23,156,Yes
+83,Sunglasses,Clothing & Accessories,102,2024-03,27,205,No
+83,Sunglasses,Clothing & Accessories,133,2024-04,24,329,Yes
+83,Sunglasses,Clothing & Accessories,106,2024-05,30,118,No
+83,Sunglasses,Clothing & Accessories,75,2024-06,29,142,No
+83,Sunglasses,Clothing & Accessories,95,2024-07,32,176,No
+83,Sunglasses,Clothing & Accessories,100,2024-08,29,204,No
+83,Sunglasses,Clothing & Accessories,90,2024-09,26,129,No
+83,Sunglasses,Clothing & Accessories,99,2024-10,29,190,No
+83,Sunglasses,Clothing & Accessories,166,2024-11,24,337,Yes
+83,Sunglasses,Clothing & Accessories,160,2024-12,28,380,No
+83,Sunglasses,Clothing & Accessories,77,2025-01,27,165,No
+83,Sunglasses,Clothing & Accessories,98,2025-02,31,230,No
+83,Sunglasses,Clothing & Accessories,104,2025-03,30,118,No
+83,Sunglasses,Clothing & Accessories,140,2025-04,26,300,Yes
+83,Sunglasses,Clothing & Accessories,106,2025-05,27,130,No
+83,Sunglasses,Clothing & Accessories,103,2025-06,28,213,No
+83,Sunglasses,Clothing & Accessories,79,2025-07,32,142,No
+83,Sunglasses,Clothing & Accessories,89,2025-08,28,205,No
+83,Sunglasses,Clothing & Accessories,110,2025-09,30,152,No
+83,Sunglasses,Clothing & Accessories,137,2025-10,24,211,Yes
+84,Scarf,Clothing & Accessories,80,2024-01,19,93,No
+84,Scarf,Clothing & Accessories,69,2024-02,18,117,Yes
+84,Scarf,Clothing & Accessories,88,2024-03,18,191,No
+84,Scarf,Clothing & Accessories,99,2024-04,19,173,No
+84,Scarf,Clothing & Accessories,71,2024-05,17,121,No
+84,Scarf,Clothing & Accessories,82,2024-06,17,178,No
+84,Scarf,Clothing & Accessories,66,2024-07,18,139,No
+84,Scarf,Clothing & Accessories,77,2024-08,21,140,No
+84,Scarf,Clothing & Accessories,73,2024-09,20,137,No
+84,Scarf,Clothing & Accessories,69,2024-10,17,127,No
+84,Scarf,Clothing & Accessories,95,2024-11,15,184,Yes
+84,Scarf,Clothing & Accessories,128,2024-12,19,228,No
+84,Scarf,Clothing & Accessories,101,2025-01,18,172,Yes
+84,Scarf,Clothing & Accessories,76,2025-02,18,104,No
+84,Scarf,Clothing & Accessories,78,2025-03,20,90,No
+84,Scarf,Clothing & Accessories,81,2025-04,18,167,No
+84,Scarf,Clothing & Accessories,75,2025-05,21,168,No
+84,Scarf,Clothing & Accessories,76,2025-06,17,91,No
+84,Scarf,Clothing & Accessories,74,2025-07,21,150,No
+84,Scarf,Clothing & Accessories,76,2025-08,20,187,No
+84,Scarf,Clothing & Accessories,88,2025-09,20,161,No
+84,Scarf,Clothing & Accessories,102,2025-10,16,181,Yes
+85,Winter Gloves,Clothing & Accessories,124,2024-01,12,301,Yes
+85,Winter Gloves,Clothing & Accessories,111,2024-02,14,169,Yes
+85,Winter Gloves,Clothing & Accessories,95,2024-03,16,233,No
+85,Winter Gloves,Clothing & Accessories,110,2024-04,15,125,No
+85,Winter Gloves,Clothing & Accessories,109,2024-05,14,192,Yes
+85,Winter Gloves,Clothing & Accessories,83,2024-06,14,185,No
+85,Winter Gloves,Clothing & Accessories,101,2024-07,17,232,No
+85,Winter Gloves,Clothing & Accessories,78,2024-08,17,171,No
+85,Winter Gloves,Clothing & Accessories,109,2024-09,17,197,No
+85,Winter Gloves,Clothing & Accessories,155,2024-10,16,204,Yes
+85,Winter Gloves,Clothing & Accessories,116,2024-11,15,256,No
+85,Winter Gloves,Clothing & Accessories,127,2024-12,15,317,No
+85,Winter Gloves,Clothing & Accessories,113,2025-01,14,182,No
+85,Winter Gloves,Clothing & Accessories,93,2025-02,17,220,No
+85,Winter Gloves,Clothing & Accessories,141,2025-03,12,287,Yes
+85,Winter Gloves,Clothing & Accessories,121,2025-04,17,236,No
+85,Winter Gloves,Clothing & Accessories,124,2025-05,16,222,Yes
+85,Winter Gloves,Clothing & Accessories,105,2025-06,14,180,Yes
+85,Winter Gloves,Clothing & Accessories,95,2025-07,14,206,Yes
+85,Winter Gloves,Clothing & Accessories,143,2025-08,13,349,Yes
+85,Winter Gloves,Clothing & Accessories,98,2025-09,15,133,No
+85,Winter Gloves,Clothing & Accessories,101,2025-10,16,161,No
+86,Raincoat,Clothing & Accessories,43,2024-01,62,71,No
+86,Raincoat,Clothing & Accessories,39,2024-02,58,43,No
+86,Raincoat,Clothing & Accessories,54,2024-03,53,65,No
+86,Raincoat,Clothing & Accessories,60,2024-04,62,89,No
+86,Raincoat,Clothing & Accessories,69,2024-05,56,147,Yes
+86,Raincoat,Clothing & Accessories,46,2024-06,53,77,No
+86,Raincoat,Clothing & Accessories,33,2024-07,59,45,No
+86,Raincoat,Clothing & Accessories,54,2024-08,50,124,Yes
+86,Raincoat,Clothing & Accessories,54,2024-09,47,129,Yes
+86,Raincoat,Clothing & Accessories,49,2024-10,60,95,No
+86,Raincoat,Clothing & Accessories,64,2024-11,57,117,No
+86,Raincoat,Clothing & Accessories,58,2024-12,54,107,No
+86,Raincoat,Clothing & Accessories,42,2025-01,65,97,No
+86,Raincoat,Clothing & Accessories,37,2025-02,63,43,No
+86,Raincoat,Clothing & Accessories,54,2025-03,53,74,No
+86,Raincoat,Clothing & Accessories,59,2025-04,54,98,Yes
+86,Raincoat,Clothing & Accessories,51,2025-05,59,115,No
+86,Raincoat,Clothing & Accessories,51,2025-06,54,106,No
+86,Raincoat,Clothing & Accessories,45,2025-07,60,75,No
+86,Raincoat,Clothing & Accessories,55,2025-08,54,87,Yes
+86,Raincoat,Clothing & Accessories,63,2025-09,50,136,Yes
+86,Raincoat,Clothing & Accessories,64,2025-10,55,107,Yes
+87,Gym Shorts,Clothing & Accessories,126,2024-01,22,260,No
+87,Gym Shorts,Clothing & Accessories,85,2024-02,22,196,No
+87,Gym Shorts,Clothing & Accessories,108,2024-03,19,155,No
+87,Gym Shorts,Clothing & Accessories,122,2024-04,20,189,No
+87,Gym Shorts,Clothing & Accessories,114,2024-05,18,217,No
+87,Gym Shorts,Clothing & Accessories,107,2024-06,20,230,No
+87,Gym Shorts,Clothing & Accessories,111,2024-07,22,174,No
+87,Gym Shorts,Clothing & Accessories,136,2024-08,15,303,Yes
+87,Gym Shorts,Clothing & Accessories,96,2024-09,19,123,No
+87,Gym Shorts,Clothing & Accessories,133,2024-10,22,193,No
+87,Gym Shorts,Clothing & Accessories,152,2024-11,20,307,No
+87,Gym Shorts,Clothing & Accessories,225,2024-12,19,253,Yes
+87,Gym Shorts,Clothing & Accessories,110,2025-01,19,205,No
+87,Gym Shorts,Clothing & Accessories,116,2025-02,18,163,No
+87,Gym Shorts,Clothing & Accessories,186,2025-03,19,377,Yes
+87,Gym Shorts,Clothing & Accessories,158,2025-04,19,239,No
+87,Gym Shorts,Clothing & Accessories,157,2025-05,18,274,Yes
+87,Gym Shorts,Clothing & Accessories,138,2025-06,22,257,No
+87,Gym Shorts,Clothing & Accessories,124,2025-07,21,154,No
+87,Gym Shorts,Clothing & Accessories,123,2025-08,19,277,No
+87,Gym Shorts,Clothing & Accessories,161,2025-09,16,229,Yes
+87,Gym Shorts,Clothing & Accessories,147,2025-10,19,177,No
+88,Tank Top,Clothing & Accessories,134,2024-01,14,259,No
+88,Tank Top,Clothing & Accessories,170,2024-02,10,379,Yes
+88,Tank Top,Clothing & Accessories,182,2024-03,11,241,Yes
+88,Tank Top,Clothing & Accessories,194,2024-04,13,214,No
+88,Tank Top,Clothing & Accessories,161,2024-05,12,306,Yes
+88,Tank Top,Clothing & Accessories,140,2024-06,14,349,No
+88,Tank Top,Clothing & Accessories,108,2024-07,14,269,No
+88,Tank Top,Clothing & Accessories,125,2024-08,13,235,No
+88,Tank Top,Clothing & Accessories,122,2024-09,12,134,No
+88,Tank Top,Clothing & Accessories,177,2024-10,13,337,No
+88,Tank Top,Clothing & Accessories,231,2024-11,11,307,Yes
+88,Tank Top,Clothing & Accessories,241,2024-12,12,571,No
+88,Tank Top,Clothing & Accessories,132,2025-01,14,308,No
+88,Tank Top,Clothing & Accessories,113,2025-02,12,262,No
+88,Tank Top,Clothing & Accessories,142,2025-03,13,242,No
+88,Tank Top,Clothing & Accessories,192,2025-04,12,333,No
+88,Tank Top,Clothing & Accessories,137,2025-05,15,219,No
+88,Tank Top,Clothing & Accessories,149,2025-06,13,230,No
+88,Tank Top,Clothing & Accessories,199,2025-07,13,456,Yes
+88,Tank Top,Clothing & Accessories,177,2025-08,12,273,Yes
+88,Tank Top,Clothing & Accessories,179,2025-09,12,221,Yes
+88,Tank Top,Clothing & Accessories,140,2025-10,13,176,No
+89,Flip Flops,Clothing & Accessories,121,2024-01,13,206,No
+89,Flip Flops,Clothing & Accessories,141,2024-02,13,218,Yes
+89,Flip Flops,Clothing & Accessories,114,2024-03,15,127,No
+89,Flip Flops,Clothing & Accessories,182,2024-04,12,438,Yes
+89,Flip Flops,Clothing & Accessories,148,2024-05,15,263,No
+89,Flip Flops,Clothing & Accessories,147,2024-06,14,360,No
+89,Flip Flops,Clothing & Accessories,126,2024-07,13,173,No
+89,Flip Flops,Clothing & Accessories,128,2024-08,13,213,No
+89,Flip Flops,Clothing & Accessories,109,2024-09,15,198,No
+89,Flip Flops,Clothing & Accessories,161,2024-10,15,212,No
+89,Flip Flops,Clothing & Accessories,174,2024-11,14,230,No
+89,Flip Flops,Clothing & Accessories,223,2024-12,16,297,No
+89,Flip Flops,Clothing & Accessories,110,2025-01,13,261,No
+89,Flip Flops,Clothing & Accessories,114,2025-02,13,197,No
+89,Flip Flops,Clothing & Accessories,122,2025-03,14,173,No
+89,Flip Flops,Clothing & Accessories,181,2025-04,15,397,No
+89,Flip Flops,Clothing & Accessories,136,2025-05,12,269,No
+89,Flip Flops,Clothing & Accessories,153,2025-06,13,304,No
+89,Flip Flops,Clothing & Accessories,138,2025-07,13,337,No
+89,Flip Flops,Clothing & Accessories,143,2025-08,12,193,Yes
+89,Flip Flops,Clothing & Accessories,148,2025-09,14,291,Yes
+89,Flip Flops,Clothing & Accessories,168,2025-10,13,287,No
+90,Woolen Beanie,Clothing & Accessories,78,2024-01,16,170,No
+90,Woolen Beanie,Clothing & Accessories,87,2024-02,16,121,No
+90,Woolen Beanie,Clothing & Accessories,96,2024-03,16,232,No
+90,Woolen Beanie,Clothing & Accessories,129,2024-04,14,234,Yes
+90,Woolen Beanie,Clothing & Accessories,119,2024-05,18,213,Yes
+90,Woolen Beanie,Clothing & Accessories,100,2024-06,19,111,No
+90,Woolen Beanie,Clothing & Accessories,79,2024-07,16,112,No
+90,Woolen Beanie,Clothing & Accessories,72,2024-08,16,144,No
+90,Woolen Beanie,Clothing & Accessories,76,2024-09,16,108,No
+90,Woolen Beanie,Clothing & Accessories,113,2024-10,18,201,No
+90,Woolen Beanie,Clothing & Accessories,140,2024-11,17,193,No
+90,Woolen Beanie,Clothing & Accessories,128,2024-12,16,172,No
+90,Woolen Beanie,Clothing & Accessories,106,2025-01,17,208,No
+90,Woolen Beanie,Clothing & Accessories,97,2025-02,17,113,No
+90,Woolen Beanie,Clothing & Accessories,105,2025-03,16,206,No
+90,Woolen Beanie,Clothing & Accessories,140,2025-04,15,279,Yes
+90,Woolen Beanie,Clothing & Accessories,89,2025-05,16,151,No
+90,Woolen Beanie,Clothing & Accessories,110,2025-06,15,194,No
+90,Woolen Beanie,Clothing & Accessories,94,2025-07,16,169,No
+90,Woolen Beanie,Clothing & Accessories,101,2025-08,16,234,No
+90,Woolen Beanie,Clothing & Accessories,139,2025-09,14,179,Yes
+90,Woolen Beanie,Clothing & Accessories,140,2025-10,15,247,Yes
+91,Face Moisturizer,Health & Beauty,153,2024-01,16,284,Yes
+91,Face Moisturizer,Health & Beauty,171,2024-02,19,284,Yes
+91,Face Moisturizer,Health & Beauty,142,2024-03,21,215,No
+91,Face Moisturizer,Health & Beauty,160,2024-04,17,257,No
+91,Face Moisturizer,Health & Beauty,204,2024-05,16,242,Yes
+91,Face Moisturizer,Health & Beauty,159,2024-06,19,272,No
+91,Face Moisturizer,Health & Beauty,176,2024-07,20,384,No
+91,Face Moisturizer,Health & Beauty,129,2024-08,17,239,No
+91,Face Moisturizer,Health & Beauty,170,2024-09,19,289,Yes
+91,Face Moisturizer,Health & Beauty,117,2024-10,19,134,No
+91,Face Moisturizer,Health & Beauty,166,2024-11,15,398,Yes
+91,Face Moisturizer,Health & Beauty,157,2024-12,19,373,No
+91,Face Moisturizer,Health & Beauty,141,2025-01,18,163,No
+91,Face Moisturizer,Health & Beauty,152,2025-02,18,330,No
+91,Face Moisturizer,Health & Beauty,137,2025-03,18,253,No
+91,Face Moisturizer,Health & Beauty,137,2025-04,17,191,No
+91,Face Moisturizer,Health & Beauty,176,2025-05,18,263,No
+91,Face Moisturizer,Health & Beauty,166,2025-06,18,384,No
+91,Face Moisturizer,Health & Beauty,141,2025-07,18,225,No
+91,Face Moisturizer,Health & Beauty,156,2025-08,20,350,No
+91,Face Moisturizer,Health & Beauty,194,2025-09,18,224,Yes
+91,Face Moisturizer,Health & Beauty,135,2025-10,21,177,No
+92,Shampoo 500ml,Health & Beauty,161,2024-01,12,309,No
+92,Shampoo 500ml,Health & Beauty,172,2024-02,12,391,No
+92,Shampoo 500ml,Health & Beauty,239,2024-03,11,525,Yes
+92,Shampoo 500ml,Health & Beauty,206,2024-04,12,270,No
+92,Shampoo 500ml,Health & Beauty,197,2024-05,13,418,No
+92,Shampoo 500ml,Health & Beauty,192,2024-06,11,342,No
+92,Shampoo 500ml,Health & Beauty,218,2024-07,13,524,No
+92,Shampoo 500ml,Health & Beauty,199,2024-08,12,252,No
+92,Shampoo 500ml,Health & Beauty,165,2024-09,13,389,No
+92,Shampoo 500ml,Health & Beauty,212,2024-10,13,388,No
+92,Shampoo 500ml,Health & Beauty,212,2024-11,13,272,No
+92,Shampoo 500ml,Health & Beauty,169,2024-12,12,304,No
+92,Shampoo 500ml,Health & Beauty,164,2025-01,11,264,No
+92,Shampoo 500ml,Health & Beauty,195,2025-02,12,235,No
+92,Shampoo 500ml,Health & Beauty,174,2025-03,12,331,No
+92,Shampoo 500ml,Health & Beauty,255,2025-04,11,554,Yes
+92,Shampoo 500ml,Health & Beauty,216,2025-05,12,434,No
+92,Shampoo 500ml,Health & Beauty,240,2025-06,11,472,No
+92,Shampoo 500ml,Health & Beauty,195,2025-07,11,239,No
+92,Shampoo 500ml,Health & Beauty,225,2025-08,13,288,No
+92,Shampoo 500ml,Health & Beauty,199,2025-09,12,452,No
+92,Shampoo 500ml,Health & Beauty,175,2025-10,11,410,No
+93,Body Lotion,Health & Beauty,134,2024-01,12,327,No
+93,Body Lotion,Health & Beauty,138,2024-02,14,165,No
+93,Body Lotion,Health & Beauty,144,2024-03,12,336,No
+93,Body Lotion,Health & Beauty,181,2024-04,14,432,No
+93,Body Lotion,Health & Beauty,156,2024-05,14,285,No
+93,Body Lotion,Health & Beauty,272,2024-06,12,517,Yes
+93,Body Lotion,Health & Beauty,160,2024-07,15,296,No
+93,Body Lotion,Health & Beauty,198,2024-08,12,295,Yes
+93,Body Lotion,Health & Beauty,181,2024-09,13,271,No
+93,Body Lotion,Health & Beauty,166,2024-10,14,220,No
+93,Body Lotion,Health & Beauty,180,2024-11,14,416,No
+93,Body Lotion,Health & Beauty,264,2024-12,12,339,Yes
+93,Body Lotion,Health & Beauty,146,2025-01,15,351,No
+93,Body Lotion,Health & Beauty,208,2025-02,13,409,Yes
+93,Body Lotion,Health & Beauty,144,2025-03,15,352,No
+93,Body Lotion,Health & Beauty,163,2025-04,15,367,No
+93,Body Lotion,Health & Beauty,184,2025-05,14,283,No
+93,Body Lotion,Health & Beauty,211,2025-06,14,353,No
+93,Body Lotion,Health & Beauty,215,2025-07,13,495,Yes
+93,Body Lotion,Health & Beauty,165,2025-08,14,237,No
+93,Body Lotion,Health & Beauty,188,2025-09,14,306,No
+93,Body Lotion,Health & Beauty,142,2025-10,15,251,No
+94,Sunscreen SPF50,Health & Beauty,148,2024-01,20,206,No
+94,Sunscreen SPF50,Health & Beauty,123,2024-02,18,206,No
+94,Sunscreen SPF50,Health & Beauty,157,2024-03,19,223,No
+94,Sunscreen SPF50,Health & Beauty,156,2024-04,20,255,No
+94,Sunscreen SPF50,Health & Beauty,201,2024-05,16,363,Yes
+94,Sunscreen SPF50,Health & Beauty,185,2024-06,17,344,No
+94,Sunscreen SPF50,Health & Beauty,183,2024-07,16,440,No
+94,Sunscreen SPF50,Health & Beauty,215,2024-08,15,270,Yes
+94,Sunscreen SPF50,Health & Beauty,124,2024-09,20,180,No
+94,Sunscreen SPF50,Health & Beauty,135,2024-10,18,299,No
+94,Sunscreen SPF50,Health & Beauty,131,2024-11,18,193,No
+94,Sunscreen SPF50,Health & Beauty,137,2024-12,18,268,No
+94,Sunscreen SPF50,Health & Beauty,212,2025-01,18,514,Yes
+94,Sunscreen SPF50,Health & Beauty,125,2025-02,17,190,No
+94,Sunscreen SPF50,Health & Beauty,177,2025-03,20,408,No
+94,Sunscreen SPF50,Health & Beauty,185,2025-04,16,313,No
+94,Sunscreen SPF50,Health & Beauty,164,2025-05,16,191,No
+94,Sunscreen SPF50,Health & Beauty,166,2025-06,18,293,No
+94,Sunscreen SPF50,Health & Beauty,200,2025-07,18,405,No
+94,Sunscreen SPF50,Health & Beauty,181,2025-08,18,429,No
+94,Sunscreen SPF50,Health & Beauty,150,2025-09,16,225,No
+94,Sunscreen SPF50,Health & Beauty,158,2025-10,16,365,No
+95,Toothbrush (pk2),Health & Beauty,226,2024-01,8,333,Yes
+95,Toothbrush (pk2),Health & Beauty,155,2024-02,9,290,No
+95,Toothbrush (pk2),Health & Beauty,146,2024-03,7,308,No
+95,Toothbrush (pk2),Health & Beauty,168,2024-04,8,230,No
+95,Toothbrush (pk2),Health & Beauty,159,2024-05,8,354,No
+95,Toothbrush (pk2),Health & Beauty,180,2024-06,7,295,No
+95,Toothbrush (pk2),Health & Beauty,193,2024-07,8,299,No
+95,Toothbrush (pk2),Health & Beauty,197,2024-08,9,223,No
+95,Toothbrush (pk2),Health & Beauty,195,2024-09,8,297,No
+95,Toothbrush (pk2),Health & Beauty,207,2024-10,8,243,Yes
+95,Toothbrush (pk2),Health & Beauty,190,2024-11,7,264,No
+95,Toothbrush (pk2),Health & Beauty,195,2024-12,8,292,No
+95,Toothbrush (pk2),Health & Beauty,196,2025-01,9,414,No
+95,Toothbrush (pk2),Health & Beauty,151,2025-02,7,270,No
+95,Toothbrush (pk2),Health & Beauty,220,2025-03,7,354,Yes
+95,Toothbrush (pk2),Health & Beauty,169,2025-04,8,288,No
+95,Toothbrush (pk2),Health & Beauty,234,2025-05,8,271,No
+95,Toothbrush (pk2),Health & Beauty,241,2025-06,9,366,No
+95,Toothbrush (pk2),Health & Beauty,179,2025-07,9,439,No
+95,Toothbrush (pk2),Health & Beauty,185,2025-08,8,297,No
+95,Toothbrush (pk2),Health & Beauty,213,2025-09,7,246,No
+95,Toothbrush (pk2),Health & Beauty,179,2025-10,8,435,No
+96,Vitamin C Tablets,Health & Beauty,123,2024-01,14,218,No
+96,Vitamin C Tablets,Health & Beauty,103,2024-02,16,141,No
+96,Vitamin C Tablets,Health & Beauty,140,2024-03,14,191,No
+96,Vitamin C Tablets,Health & Beauty,122,2024-04,15,281,No
+96,Vitamin C Tablets,Health & Beauty,179,2024-05,13,209,Yes
+96,Vitamin C Tablets,Health & Beauty,158,2024-06,14,292,No
+96,Vitamin C Tablets,Health & Beauty,207,2024-07,13,376,Yes
+96,Vitamin C Tablets,Health & Beauty,136,2024-08,14,239,No
+96,Vitamin C Tablets,Health & Beauty,146,2024-09,16,228,No
+96,Vitamin C Tablets,Health & Beauty,127,2024-10,13,237,No
+96,Vitamin C Tablets,Health & Beauty,147,2024-11,14,364,No
+96,Vitamin C Tablets,Health & Beauty,126,2024-12,17,293,No
+96,Vitamin C Tablets,Health & Beauty,192,2025-01,13,340,Yes
+96,Vitamin C Tablets,Health & Beauty,143,2025-02,13,338,Yes
+96,Vitamin C Tablets,Health & Beauty,143,2025-03,16,177,No
+96,Vitamin C Tablets,Health & Beauty,124,2025-04,15,150,No
+96,Vitamin C Tablets,Health & Beauty,146,2025-05,15,281,No
+96,Vitamin C Tablets,Health & Beauty,154,2025-06,14,207,No
+96,Vitamin C Tablets,Health & Beauty,162,2025-07,17,334,No
+96,Vitamin C Tablets,Health & Beauty,125,2025-08,14,308,No
+96,Vitamin C Tablets,Health & Beauty,130,2025-09,14,261,No
+96,Vitamin C Tablets,Health & Beauty,149,2025-10,13,276,No
+97,Hand Sanitizer,Health & Beauty,383,2024-01,4,789,Yes
+97,Hand Sanitizer,Health & Beauty,233,2024-02,5,482,No
+97,Hand Sanitizer,Health & Beauty,282,2024-03,5,454,No
+97,Hand Sanitizer,Health & Beauty,326,2024-04,5,802,No
+97,Hand Sanitizer,Health & Beauty,334,2024-05,5,566,No
+97,Hand Sanitizer,Health & Beauty,308,2024-06,5,695,No
+97,Hand Sanitizer,Health & Beauty,345,2024-07,5,527,No
+97,Hand Sanitizer,Health & Beauty,266,2024-08,5,559,No
+97,Hand Sanitizer,Health & Beauty,333,2024-09,5,585,Yes
+97,Hand Sanitizer,Health & Beauty,246,2024-10,5,377,No
+97,Hand Sanitizer,Health & Beauty,393,2024-11,4,539,Yes
+97,Hand Sanitizer,Health & Beauty,264,2024-12,5,622,No
+97,Hand Sanitizer,Health & Beauty,263,2025-01,5,392,No
+97,Hand Sanitizer,Health & Beauty,308,2025-02,5,371,No
+97,Hand Sanitizer,Health & Beauty,393,2025-03,4,739,Yes
+97,Hand Sanitizer,Health & Beauty,343,2025-04,5,433,No
+97,Hand Sanitizer,Health & Beauty,334,2025-05,5,493,No
+97,Hand Sanitizer,Health & Beauty,406,2025-06,5,1014,No
+97,Hand Sanitizer,Health & Beauty,347,2025-07,5,491,No
+97,Hand Sanitizer,Health & Beauty,462,2025-08,4,746,Yes
+97,Hand Sanitizer,Health & Beauty,397,2025-09,5,778,Yes
+97,Hand Sanitizer,Health & Beauty,425,2025-10,4,773,Yes
+98,Lip Balm,Health & Beauty,237,2024-01,4,550,Yes
+98,Lip Balm,Health & Beauty,218,2024-02,4,282,No
+98,Lip Balm,Health & Beauty,244,2024-03,4,406,No
+98,Lip Balm,Health & Beauty,249,2024-04,4,609,No
+98,Lip Balm,Health & Beauty,300,2024-05,4,376,No
+98,Lip Balm,Health & Beauty,266,2024-06,4,505,No
+98,Lip Balm,Health & Beauty,241,2024-07,4,290,No
+98,Lip Balm,Health & Beauty,235,2024-08,4,479,No
+98,Lip Balm,Health & Beauty,268,2024-09,4,342,No
+98,Lip Balm,Health & Beauty,245,2024-10,4,594,No
+98,Lip Balm,Health & Beauty,238,2024-11,4,464,No
+98,Lip Balm,Health & Beauty,299,2024-12,4,746,No
+98,Lip Balm,Health & Beauty,210,2025-01,4,410,No
+98,Lip Balm,Health & Beauty,226,2025-02,4,324,No
+98,Lip Balm,Health & Beauty,217,2025-03,4,351,No
+98,Lip Balm,Health & Beauty,329,2025-04,4,644,Yes
+98,Lip Balm,Health & Beauty,291,2025-05,4,581,No
+98,Lip Balm,Health & Beauty,255,2025-06,4,323,No
+98,Lip Balm,Health & Beauty,389,2025-07,4,858,Yes
+98,Lip Balm,Health & Beauty,305,2025-08,3,362,Yes
+98,Lip Balm,Health & Beauty,275,2025-09,4,603,Yes
+98,Lip Balm,Health & Beauty,284,2025-10,4,592,No
+99,Facial Cleanser,Health & Beauty,111,2024-01,18,225,No
+99,Facial Cleanser,Health & Beauty,121,2024-02,16,209,No
+99,Facial Cleanser,Health & Beauty,122,2024-03,15,224,No
+99,Facial Cleanser,Health & Beauty,139,2024-04,17,282,No
+99,Facial Cleanser,Health & Beauty,182,2024-05,15,435,Yes
+99,Facial Cleanser,Health & Beauty,158,2024-06,14,182,No
+99,Facial Cleanser,Health & Beauty,192,2024-07,14,213,Yes
+99,Facial Cleanser,Health & Beauty,179,2024-08,15,374,Yes
+99,Facial Cleanser,Health & Beauty,115,2024-09,17,127,No
+99,Facial Cleanser,Health & Beauty,122,2024-10,15,250,No
+99,Facial Cleanser,Health & Beauty,137,2024-11,16,251,No
+99,Facial Cleanser,Health & Beauty,169,2024-12,14,398,Yes
+99,Facial Cleanser,Health & Beauty,118,2025-01,15,295,Yes
+99,Facial Cleanser,Health & Beauty,130,2025-02,15,175,No
+99,Facial Cleanser,Health & Beauty,148,2025-03,16,229,No
+99,Facial Cleanser,Health & Beauty,121,2025-04,17,239,No
+99,Facial Cleanser,Health & Beauty,156,2025-05,13,369,Yes
+99,Facial Cleanser,Health & Beauty,136,2025-06,16,235,No
+99,Facial Cleanser,Health & Beauty,164,2025-07,15,403,No
+99,Facial Cleanser,Health & Beauty,157,2025-08,16,297,No
+99,Facial Cleanser,Health & Beauty,135,2025-09,15,246,No
+99,Facial Cleanser,Health & Beauty,145,2025-10,17,249,No
+100,Hair Conditioner,Health & Beauty,169,2024-01,14,302,No
+100,Hair Conditioner,Health & Beauty,146,2024-02,13,362,No
+100,Hair Conditioner,Health & Beauty,226,2024-03,10,266,Yes
+100,Hair Conditioner,Health & Beauty,196,2024-04,11,288,Yes
+100,Hair Conditioner,Health & Beauty,194,2024-05,12,353,No
+100,Hair Conditioner,Health & Beauty,178,2024-06,12,343,No
+100,Hair Conditioner,Health & Beauty,167,2024-07,12,201,No
+100,Hair Conditioner,Health & Beauty,193,2024-08,14,416,No
+100,Hair Conditioner,Health & Beauty,171,2024-09,14,302,No
+100,Hair Conditioner,Health & Beauty,135,2024-10,13,266,No
+100,Hair Conditioner,Health & Beauty,211,2024-11,11,422,Yes
+100,Hair Conditioner,Health & Beauty,204,2024-12,14,322,No
+100,Hair Conditioner,Health & Beauty,168,2025-01,14,392,No
+100,Hair Conditioner,Health & Beauty,166,2025-02,13,317,No
+100,Hair Conditioner,Health & Beauty,203,2025-03,14,244,No
+100,Hair Conditioner,Health & Beauty,222,2025-04,13,394,Yes
+100,Hair Conditioner,Health & Beauty,211,2025-05,12,453,No
+100,Hair Conditioner,Health & Beauty,188,2025-06,12,427,No
+100,Hair Conditioner,Health & Beauty,231,2025-07,12,337,No
+100,Hair Conditioner,Health & Beauty,216,2025-08,13,443,No
+100,Hair Conditioner,Health & Beauty,182,2025-09,13,288,No
+100,Hair Conditioner,Health & Beauty,202,2025-10,12,435,No
+101,Nail Polish,Health & Beauty,166,2024-01,7,194,No
+101,Nail Polish,Health & Beauty,206,2024-02,7,469,Yes
+101,Nail Polish,Health & Beauty,177,2024-03,6,253,No
+101,Nail Polish,Health & Beauty,165,2024-04,7,402,No
+101,Nail Polish,Health & Beauty,236,2024-05,7,400,No
+101,Nail Polish,Health & Beauty,219,2024-06,8,526,No
+101,Nail Polish,Health & Beauty,236,2024-07,6,558,No
+101,Nail Polish,Health & Beauty,170,2024-08,6,288,No
+101,Nail Polish,Health & Beauty,185,2024-09,8,340,No
+101,Nail Polish,Health & Beauty,150,2024-10,6,335,No
+101,Nail Polish,Health & Beauty,202,2024-11,7,410,Yes
+101,Nail Polish,Health & Beauty,211,2024-12,6,281,No
+101,Nail Polish,Health & Beauty,172,2025-01,7,301,No
+101,Nail Polish,Health & Beauty,164,2025-02,7,351,No
+101,Nail Polish,Health & Beauty,257,2025-03,6,329,Yes
+101,Nail Polish,Health & Beauty,238,2025-04,6,556,Yes
+101,Nail Polish,Health & Beauty,194,2025-05,8,380,No
+101,Nail Polish,Health & Beauty,219,2025-06,6,460,No
+101,Nail Polish,Health & Beauty,239,2025-07,7,357,No
+101,Nail Polish,Health & Beauty,181,2025-08,7,381,No
+101,Nail Polish,Health & Beauty,230,2025-09,6,361,Yes
+101,Nail Polish,Health & Beauty,256,2025-10,6,467,Yes
+102,Multivitamin (pk30),Health & Beauty,85,2024-01,20,198,No
+102,Multivitamin (pk30),Health & Beauty,120,2024-02,18,214,No
+102,Multivitamin (pk30),Health & Beauty,125,2024-03,19,142,No
+102,Multivitamin (pk30),Health & Beauty,144,2024-04,17,290,Yes
+102,Multivitamin (pk30),Health & Beauty,141,2024-05,17,201,Yes
+102,Multivitamin (pk30),Health & Beauty,105,2024-06,19,134,No
+102,Multivitamin (pk30),Health & Beauty,118,2024-07,22,149,No
+102,Multivitamin (pk30),Health & Beauty,126,2024-08,18,289,No
+102,Multivitamin (pk30),Health & Beauty,109,2024-09,15,136,Yes
+102,Multivitamin (pk30),Health & Beauty,97,2024-10,20,177,No
+102,Multivitamin (pk30),Health & Beauty,140,2024-11,21,223,Yes
+102,Multivitamin (pk30),Health & Beauty,115,2024-12,19,244,No
+102,Multivitamin (pk30),Health & Beauty,123,2025-01,20,298,No
+102,Multivitamin (pk30),Health & Beauty,112,2025-02,19,138,No
+102,Multivitamin (pk30),Health & Beauty,112,2025-03,19,156,No
+102,Multivitamin (pk30),Health & Beauty,106,2025-04,22,184,No
+102,Multivitamin (pk30),Health & Beauty,188,2025-05,18,356,Yes
+102,Multivitamin (pk30),Health & Beauty,113,2025-06,20,198,No
+102,Multivitamin (pk30),Health & Beauty,140,2025-07,22,317,No
+102,Multivitamin (pk30),Health & Beauty,107,2025-08,20,120,No
+102,Multivitamin (pk30),Health & Beauty,121,2025-09,19,267,No
+102,Multivitamin (pk30),Health & Beauty,134,2025-10,17,191,Yes
+103,Eye Drops,Health & Beauty,80,2024-01,10,94,No
+103,Eye Drops,Health & Beauty,101,2024-02,9,249,Yes
+103,Eye Drops,Health & Beauty,90,2024-03,10,144,No
+103,Eye Drops,Health & Beauty,113,2024-04,10,129,No
+103,Eye Drops,Health & Beauty,149,2024-05,11,300,Yes
+103,Eye Drops,Health & Beauty,117,2024-06,11,136,No
+103,Eye Drops,Health & Beauty,110,2024-07,10,206,No
+103,Eye Drops,Health & Beauty,88,2024-08,12,198,No
+103,Eye Drops,Health & Beauty,109,2024-09,9,143,Yes
+103,Eye Drops,Health & Beauty,104,2024-10,11,179,No
+103,Eye Drops,Health & Beauty,112,2024-11,11,234,No
+103,Eye Drops,Health & Beauty,95,2024-12,11,222,No
+103,Eye Drops,Health & Beauty,86,2025-01,11,127,No
+103,Eye Drops,Health & Beauty,112,2025-02,9,248,Yes
+103,Eye Drops,Health & Beauty,122,2025-03,10,226,Yes
+103,Eye Drops,Health & Beauty,87,2025-04,10,126,No
+103,Eye Drops,Health & Beauty,97,2025-05,11,122,No
+103,Eye Drops,Health & Beauty,123,2025-06,11,258,No
+103,Eye Drops,Health & Beauty,100,2025-07,10,242,No
+103,Eye Drops,Health & Beauty,122,2025-08,10,282,No
+103,Eye Drops,Health & Beauty,87,2025-09,12,196,No
+103,Eye Drops,Health & Beauty,103,2025-10,12,162,No
+104,Cotton Pads (pk),Health & Beauty,212,2024-01,4,384,No
+104,Cotton Pads (pk),Health & Beauty,234,2024-02,4,413,No
+104,Cotton Pads (pk),Health & Beauty,273,2024-03,4,645,No
+104,Cotton Pads (pk),Health & Beauty,340,2024-04,3,721,Yes
+104,Cotton Pads (pk),Health & Beauty,265,2024-05,4,644,No
+104,Cotton Pads (pk),Health & Beauty,313,2024-06,4,369,No
+104,Cotton Pads (pk),Health & Beauty,466,2024-07,4,611,Yes
+104,Cotton Pads (pk),Health & Beauty,317,2024-08,4,488,No
+104,Cotton Pads (pk),Health & Beauty,252,2024-09,4,488,No
+104,Cotton Pads (pk),Health & Beauty,235,2024-10,4,269,No
+104,Cotton Pads (pk),Health & Beauty,309,2024-11,4,765,No
+104,Cotton Pads (pk),Health & Beauty,250,2024-12,4,592,No
+104,Cotton Pads (pk),Health & Beauty,227,2025-01,4,543,No
+104,Cotton Pads (pk),Health & Beauty,283,2025-02,4,592,No
+104,Cotton Pads (pk),Health & Beauty,247,2025-03,4,510,No
+104,Cotton Pads (pk),Health & Beauty,283,2025-04,4,621,No
+104,Cotton Pads (pk),Health & Beauty,299,2025-05,4,661,No
+104,Cotton Pads (pk),Health & Beauty,337,2025-06,4,478,No
+104,Cotton Pads (pk),Health & Beauty,359,2025-07,3,500,Yes
+104,Cotton Pads (pk),Health & Beauty,338,2025-08,4,421,No
+104,Cotton Pads (pk),Health & Beauty,288,2025-09,4,355,No
+104,Cotton Pads (pk),Health & Beauty,277,2025-10,4,446,No
+105,Deodorant,Health & Beauty,173,2024-01,10,358,No
+105,Deodorant,Health & Beauty,214,2024-02,8,370,No
+105,Deodorant,Health & Beauty,181,2024-03,9,371,No
+105,Deodorant,Health & Beauty,210,2024-04,10,413,No
+105,Deodorant,Health & Beauty,254,2024-05,9,456,No
+105,Deodorant,Health & Beauty,259,2024-06,10,434,No
+105,Deodorant,Health & Beauty,227,2024-07,8,512,No
+105,Deodorant,Health & Beauty,218,2024-08,8,486,No
+105,Deodorant,Health & Beauty,208,2024-09,9,300,No
+105,Deodorant,Health & Beauty,220,2024-10,8,272,No
+105,Deodorant,Health & Beauty,236,2024-11,9,374,No
+105,Deodorant,Health & Beauty,259,2024-12,10,382,No
+105,Deodorant,Health & Beauty,216,2025-01,8,374,No
+105,Deodorant,Health & Beauty,217,2025-02,8,248,No
+105,Deodorant,Health & Beauty,186,2025-03,10,238,No
+105,Deodorant,Health & Beauty,262,2025-04,8,542,No
+105,Deodorant,Health & Beauty,227,2025-05,10,357,No
+105,Deodorant,Health & Beauty,313,2025-06,8,457,Yes
+105,Deodorant,Health & Beauty,219,2025-07,10,537,No
+105,Deodorant,Health & Beauty,227,2025-08,8,356,No
+105,Deodorant,Health & Beauty,214,2025-09,9,366,No
+105,Deodorant,Health & Beauty,228,2025-10,9,470,No
